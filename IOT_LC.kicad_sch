@@ -26430,6 +26430,12 @@
 		(uuid "167645bb-5093-4d79-a90b-6076d5bd8bcf")
 	)
 	(junction
+		(at 267.97 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "19de7f1b-4589-482e-9d06-fb3c21c84a9a")
+	)
+	(junction
 		(at 267.97 344.17)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -27942,6 +27948,16 @@
 			(type default)
 		)
 		(uuid "205ad734-ee70-40fc-8806-088bc1a9ce0d")
+	)
+	(wire
+		(pts
+			(xy 267.97 205.74) (xy 273.05 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20abb8e8-2a72-44ad-bd8d-a74b6d74f554")
 	)
 	(wire
 		(pts
@@ -30205,6 +30221,16 @@
 	)
 	(wire
 		(pts
+			(xy 267.97 203.2) (xy 267.97 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bc933b5-e705-4325-b242-503a01541193")
+	)
+	(wire
+		(pts
 			(xy 285.75 275.59) (xy 276.86 275.59)
 		)
 		(stroke
@@ -30435,7 +30461,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 205.74) (xy 273.05 205.74)
+			(xy 261.62 205.74) (xy 267.97 205.74)
 		)
 		(stroke
 			(width 0)
@@ -39909,7 +39935,7 @@
 				)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10k"
 			(at 243.84 270.51 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -40241,7 +40267,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7kΩ"
+		(property "Value" "4.7k"
 			(at 244.856 422.91 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -40284,7 +40310,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17673"
+		(property "LCSC" "C23162"
 			(at 245.11 422.91 0)
 			(hide yes)
 			(show_name no)
@@ -40528,6 +40554,39 @@
 		)
 		(property "Specifications" ""
 			(at 245.11 422.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting" ""
+			(at 245.11 422.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" ""
+			(at 245.11 422.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 245.11 422.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41229,7 +41288,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C29823"
+		(property "LCSC" "C23162"
 			(at 465.328 117.348 0)
 			(hide yes)
 			(show_name no)
@@ -41449,6 +41508,39 @@
 				)
 			)
 		)
+		(property "Mounting" ""
+			(at 465.328 117.348 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" ""
+			(at 465.328 117.348 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 465.328 117.348 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "519d2e58-4bc2-4bf7-ba32-5f88264f038e")
 		)
@@ -41486,7 +41578,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "560Ω"
+		(property "Value" "560r"
 			(at 715.01 259.08 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -42874,7 +42966,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.6kΩ"
+		(property "Value" "5.6k"
 			(at 347.98 251.46 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -42939,7 +43031,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25792"
+		(property "LCSC Part #" "C23189"
 			(at 365.76 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -43468,6 +43560,17 @@
 		)
 		(property "Specifications" ""
 			(at 347.98 251.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" ""
+			(at 347.98 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44362,7 +44465,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220kΩ"
+		(property "Value" "220k"
 			(at 247.65 281.94 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -47902,7 +48005,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10k"
 			(at 267.97 365.76 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -49337,7 +49440,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10k"
 			(at 267.97 311.15 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -49671,7 +49774,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10k"
 			(at 43.18 372.11 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -50868,7 +50971,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10k"
 			(at 266.7 257.81 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -51201,7 +51304,7 @@
 				)
 			)
 		)
-		(property "Value" "10Ω"
+		(property "Value" "10r"
 			(at 267.97 173.99 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -52844,7 +52947,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 278.13 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -53206,6 +53309,17 @@
 				)
 			)
 		)
+		(property "Assembly" ""
+			(at 260.35 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a289df8b-2f74-4366-972c-6c180a9e8ec7")
 		)
@@ -53244,7 +53358,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1kΩ"
+		(property "Value" "1k"
 			(at 66.04 372.11 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -54203,7 +54317,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7kΩ"
+		(property "Value" "4.7k"
 			(at 39.37 30.48 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -55058,7 +55172,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1kΩ"
+		(property "Value" "1k"
 			(at 162.56 372.11 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -55836,7 +55950,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220kΩ"
+		(property "Value" "220k"
 			(at 248.92 445.77 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -56437,7 +56551,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7kΩ"
+		(property "Value" "4.7k"
 			(at 244.856 367.03 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -56480,7 +56594,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17673"
+		(property "LCSC" "C23162"
 			(at 245.11 367.03 0)
 			(hide yes)
 			(show_name no)
@@ -56724,6 +56838,39 @@
 		)
 		(property "Specifications" ""
 			(at 245.11 367.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting" ""
+			(at 245.11 367.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" ""
+			(at 245.11 367.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 245.11 367.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61755,7 +61902,7 @@
 				)
 			)
 		)
-		(property "Value" "10Ω"
+		(property "Value" "10r"
 			(at 267.97 148.59 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -62265,7 +62412,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1kΩ"
+		(property "Value" "1k"
 			(at 111.76 372.11 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -63307,7 +63454,7 @@
 				)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10k"
 			(at 245.11 434.34 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -64998,7 +65145,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7kΩ"
+		(property "Value" "4.7k"
 			(at 244.856 312.42 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -65041,7 +65188,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17673"
+		(property "LCSC" "C23162"
 			(at 245.11 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -65285,6 +65432,39 @@
 		)
 		(property "Specifications" ""
 			(at 245.11 312.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting" ""
+			(at 245.11 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" ""
+			(at 245.11 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 245.11 312.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72593,7 +72773,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "27kΩ"
+		(property "Value" "27k"
 			(at 520.7 158.75 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -74823,7 +75003,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.6kΩ"
+		(property "Value" "5.6k"
 			(at 347.98 290.83 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -74888,7 +75068,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25792"
+		(property "LCSC Part #" "C23189"
 			(at 365.76 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -75417,6 +75597,17 @@
 		)
 		(property "Specifications" ""
 			(at 347.98 290.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" ""
+			(at 347.98 290.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76563,7 +76754,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.6kΩ"
+		(property "Value" "5.6k"
 			(at 347.726 372.11 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -76628,7 +76819,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25792"
+		(property "LCSC Part #" "C23189"
 			(at 365.76 372.11 0)
 			(hide yes)
 			(show_name no)
@@ -77166,6 +77357,17 @@
 				)
 			)
 		)
+		(property "Assembly" ""
+			(at 347.98 372.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fbb4d1d0-3f31-4786-a8fb-dcaaeebafa79")
 		)
@@ -77270,7 +77472,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C52923"
+		(property "LCSC Part #" "C15849"
 			(at 149.86 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -77755,6 +77957,17 @@
 			)
 		)
 		(property "Specifications" ""
+			(at 149.86 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" ""
 			(at 149.86 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -78911,7 +79124,7 @@
 				)
 			)
 		)
-		(property "Value" "3.3kΩ"
+		(property "Value" "3.3k"
 			(at 274.32 359.41 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -81167,7 +81380,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.2kΩ"
+		(property "Value" "1.2k"
 			(at 530.86 158.75 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -81871,7 +82084,7 @@
 				)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10k"
 			(at 245.11 378.46 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -82204,7 +82417,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7kΩ"
+		(property "Value" "4.7k"
 			(at 537.21 158.75 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -82603,7 +82816,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 68.58 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -83088,6 +83301,17 @@
 			)
 		)
 		(property "Specifications" ""
+			(at 68.58 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" ""
 			(at 68.58 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -83758,7 +83982,7 @@
 				)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10k"
 			(at 245.11 323.85 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -85936,7 +86160,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 162.052 35.052 0)
 			(hide yes)
 			(show_name no)
@@ -86421,6 +86645,17 @@
 			)
 		)
 		(property "Specifications" ""
+			(at 162.052 52.832 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" ""
 			(at 162.052 52.832 0)
 			(hide yes)
 			(show_name no)
@@ -87262,7 +87497,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.6kΩ"
+		(property "Value" "5.6k"
 			(at 347.726 331.724 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -87327,7 +87562,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25792"
+		(property "LCSC Part #" "C23189"
 			(at 365.76 331.47 0)
 			(hide yes)
 			(show_name no)
@@ -87865,6 +88100,17 @@
 				)
 			)
 		)
+		(property "Assembly" ""
+			(at 347.98 331.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7107a69e-00d1-4b97-8e54-ef55858884c9")
 		)
@@ -88094,7 +88340,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Capacitors:0603,100nF")
-		(at 267.97 200.66 90)
+		(at 267.97 199.39 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -88105,27 +88351,29 @@
 		(fields_autoplaced yes)
 		(uuid "aab92cb8-5217-4791-940e-e74fdcb80ebe")
 		(property "Reference" "C101"
-			(at 267.97 191.77 90)
+			(at 270.51 196.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "100nF"
-			(at 267.97 194.31 90)
+			(at 270.51 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.8 0.8)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:C_0603"
-			(at 267.97 202.438 90)
+			(at 269.748 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88136,7 +88384,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88147,7 +88395,7 @@
 			)
 		)
 		(property "Description" "50V 100nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88158,7 +88406,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88169,7 +88417,7 @@
 			)
 		)
 		(property "MPN" "C0805C104K5RACTU"
-			(at 283.21 200.66 0)
+			(at 267.97 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88180,7 +88428,7 @@
 			)
 		)
 		(property "LCSC Part #" "C14663"
-			(at 285.75 200.66 0)
+			(at 267.97 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88191,7 +88439,7 @@
 			)
 		)
 		(property "Field10" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88202,7 +88450,7 @@
 			)
 		)
 		(property "Field9" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88213,7 +88461,7 @@
 			)
 		)
 		(property "Notes" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88224,7 +88472,7 @@
 			)
 		)
 		(property "Part Type" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88235,7 +88483,7 @@
 			)
 		)
 		(property "Priority" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88246,7 +88494,7 @@
 			)
 		)
 		(property "Rating" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88257,7 +88505,7 @@
 			)
 		)
 		(property "SKU" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88268,7 +88516,7 @@
 			)
 		)
 		(property "Status" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88279,7 +88527,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88290,7 +88538,7 @@
 			)
 		)
 		(property "Supplier PN" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88301,7 +88549,7 @@
 			)
 		)
 		(property "Temperature" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88312,7 +88560,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88323,7 +88571,7 @@
 			)
 		)
 		(property "Voltage" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88334,7 +88582,7 @@
 			)
 		)
 		(property "Mounting" "SMD"
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88345,7 +88593,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88356,7 +88604,7 @@
 			)
 		)
 		(property "CREATOR" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88367,7 +88615,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88378,7 +88626,7 @@
 			)
 		)
 		(property "MANUFACTURER" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88389,7 +88637,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88400,7 +88648,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88411,7 +88659,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88422,7 +88670,7 @@
 			)
 		)
 		(property "PARTREV" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88433,7 +88681,7 @@
 			)
 		)
 		(property "Price" "0.006USD"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88444,7 +88692,7 @@
 			)
 		)
 		(property "STANDARD" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88455,7 +88703,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88466,7 +88714,7 @@
 			)
 		)
 		(property "VERIFIER" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88477,7 +88725,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88488,7 +88736,7 @@
 			)
 		)
 		(property "Assembly" ""
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88499,7 +88747,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88510,7 +88758,7 @@
 			)
 		)
 		(property "Stock" "70324515"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88521,7 +88769,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88532,7 +88780,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88543,7 +88791,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88554,7 +88802,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88565,7 +88813,7 @@
 			)
 		)
 		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88576,7 +88824,7 @@
 			)
 		)
 		(property "Part" "CC0603KRX7R9BB104"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88587,17 +88835,18 @@
 			)
 		)
 		(property "Voltage Rated" "50V"
-			(at 267.97 196.85 90)
+			(at 270.51 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.8 0.8)
 				)
+				(justify right)
 			)
 		)
 		(property "Capacitance" "100nF"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88608,7 +88857,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
-			(at 267.97 200.66 0)
+			(at 267.97 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88619,7 +88868,7 @@
 			)
 		)
 		(property "Display" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88630,7 +88879,7 @@
 			)
 		)
 		(property "JLCPCB ID" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88641,7 +88890,7 @@
 			)
 		)
 		(property "Part Number" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88652,7 +88901,7 @@
 			)
 		)
 		(property "Production Stage" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88663,7 +88912,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88674,7 +88923,7 @@
 			)
 		)
 		(property "Specifications" ""
-			(at 267.97 200.66 90)
+			(at 267.97 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88720,7 +88969,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7kΩ"
+		(property "Value" "4.7k"
 			(at 243.586 259.08 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -88763,7 +89012,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17673"
+		(property "LCSC" "C23162"
 			(at 243.84 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -89007,6 +89256,39 @@
 		)
 		(property "Specifications" ""
 			(at 243.84 259.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting" ""
+			(at 243.84 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" ""
+			(at 243.84 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 243.84 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -92693,7 +92975,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10k"
 			(at 86.36 372.11 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -93180,7 +93462,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "560Ω"
+		(property "Value" "560r"
 			(at 514.35 158.75 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -93513,7 +93795,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "180kΩ"
+		(property "Value" "180k"
 			(at 745.49 246.38 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -94322,7 +94604,7 @@
 				)
 			)
 		)
-		(property "Value" "3.3kΩ"
+		(property "Value" "3.3k"
 			(at 274.32 415.29 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -98064,7 +98346,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3kΩ"
+		(property "Value" "3.3k"
 			(at 739.14 246.126 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -99279,7 +99561,7 @@
 				)
 			)
 		)
-		(property "Value" "3.3kΩ"
+		(property "Value" "3.3k"
 			(at 273.05 251.46 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -100090,7 +100372,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220kΩ"
+		(property "Value" "220k"
 			(at 248.92 335.28 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -100424,7 +100706,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10k"
 			(at 135.89 372.11 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -101542,7 +101824,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10kΩ"
+		(property "Value" "10k"
 			(at 267.97 421.64 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -103486,7 +103768,7 @@
 				)
 			)
 		)
-		(property "Value" "3.3kΩ"
+		(property "Value" "3.3k"
 			(at 274.32 304.8 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -104211,7 +104493,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "27kΩ"
+		(property "Value" "27k"
 			(at 721.36 259.08 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -105483,7 +105765,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220kΩ"
+		(property "Value" "220k"
 			(at 248.92 389.89 90)
 			(show_name no)
 			(do_not_autoplace yes)
