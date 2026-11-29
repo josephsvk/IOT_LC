@@ -92,7 +92,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -19091,6 +19090,19 @@
 				)
 			)
 		)
+		(property "Assembly" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cdca6bc2-7ff2-439c-b80d-6b38e3c3efc5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a4a8dbe3-5132-4e06-9460-69333c65ca2b")
 		(sheetname "/")
 		(sheetfile "IOT_LC.kicad_sch")
@@ -19100,7 +19112,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.31 -1.08)
@@ -41730,13 +41742,16 @@
 			)
 		)
 	)
-	(footprint "EasyEDA:C0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "2c855e3e-795f-4c6d-a1a8-b64b6f2cda13")
 		(at 116.958116 85.03 90)
+		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "capacitor")
 		(property "Reference" "C404"
-			(at 3.4 0.01 90)
+			(at -0.3 1.7 90)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "61cb8d73-6e62-4c98-937b-d1e447b74d9e")
 			(effects
 				(font
@@ -41747,7 +41762,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 -4 90)
+			(at 0 -1.43 90)
 			(layer "B.Fab")
 			(uuid "3bf898a7-24e7-4457-93cf-901be1632c08")
 			(effects
@@ -41758,35 +41773,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2181816.pdf"
-			(at 0 0 90)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
+			(at 0 0 270)
+			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "e48b6864-6fb9-49e6-b537-f69f76afb647")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Description" "+/-10%, 16V, X7R, MLCC"
-			(at 0 0 90)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "1ce69f57-a050-44aa-8c02-f91352389f3e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "LCSC Part" ""
-			(at 0 0 90)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "b5ac5a41-b0a7-4b36-ab49-b757dcd83117")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41795,12 +41787,26 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "KEMET(基美)"
+		(property "Description" "50V 100nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "60faf6ed-3987-401d-b884-faf80fe28a4f")
+			(uuid "1ce69f57-a050-44aa-8c02-f91352389f3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ac4fb7b2-e810-4801-9043-3d893c89d388")
 			(effects
 				(font
 					(size 1 1)
@@ -41810,375 +41816,11 @@
 			)
 		)
 		(property "MPN" "C0603C104K4RACTU"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "d2258c30-4925-44a9-8604-beb4f22d3c51")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Field10" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "9c99965b-d6dc-4fbf-a2a2-1c188cf8578f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Field9" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "a3519a30-3e63-40b8-9c35-7d432d04e892")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Notes" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "5e78eb84-1376-4332-ae27-19e30b0df656")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Part Type" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "54938fd4-a88d-42a8-ab08-01dbc3e9212b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Priority" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "f2a73b82-e59e-4366-8ad6-f2dd00fd8ee5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Rating" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "387ead9c-ad28-4a37-b9e5-c38290446c34")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "SKU" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "57ec8832-1409-4652-b01d-1d8f333d4e9a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Status" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "a10f71e6-7d19-4b4f-af71-4374972c8fee")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Supplier" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "36e42b9d-1f03-43b2-aaf7-26b478be7bd6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Supplier PN" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "7b278afd-9567-41e0-9d22-2bca5e424b27")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Temperature" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "cceee597-7f17-4339-8267-e18531b81a84")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Tolerance" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "7ad52e92-336a-411d-a5b5-666dd8c52064")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Voltage" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "cb3a4fbe-e95a-47d2-bf2a-c07e21f294ae")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Mounting" "SMD"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "e277bb69-254b-43df-8897-e58127880e9d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Availability" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "dfde13b0-4361-45e0-a70e-7dae57c5d213")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "CREATOR" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "ce7d073a-70ce-4e5e-9e7a-da6f67bae77b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Check_prices" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "c0d8c553-664c-40e4-9d40-2f0574c196bd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "19ec57d8-62f1-41ce-9750-94a9035cbe70")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "903b958f-33d4-470c-97f9-ec121693e6db")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MF" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "1173eacc-85de-4d4b-ac84-9fe0100d2583")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MP" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "2abfd9e3-8a55-44fe-b541-aea28b6db9b5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "PARTREV" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "4dabd8dc-dd15-4ff8-adc2-6bfd46230c90")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Price" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "b7c0e1f9-4c99-4dfc-8cfe-5e7a8c9554fc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "STANDARD" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "c72a7132-1373-47bd-9b09-8b931f0ab77f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "338f7ed1-a6df-4078-8396-40e17937c2b9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "VERIFIER" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "f9b16348-d54b-41e4-8349-196523cf5eec")
+			(uuid "069bfced-79d9-4e55-93ac-6ba209c09799")
 			(effects
 				(font
 					(size 1 1)
@@ -42192,7 +41834,539 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d69bc80a-2cda-45de-9292-774390f46148")
+			(uuid "8cf7c19c-d72c-450f-a08d-b151f0042ed3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Field10" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2ee62f10-f4da-4eef-b435-39a9fb84404e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Field9" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b0cc5a18-f636-458f-92dd-6aea2135d564")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Notes" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ce3c5d72-3c59-47f4-b865-af7775cddd1d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part Type" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "77e62107-5e6c-4bc9-aa48-594096e1676e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Priority" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "476edefd-baf0-4d7d-8c3c-39cbed398c05")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Rating" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "dbe2e4ea-ae61-487f-8aff-3f1718a176be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "SKU" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "42b4ce38-1a0d-4cd7-8cea-96dcfb3baf8a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Status" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5245820a-3dca-497f-9452-0257f0d922f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Supplier" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2f7139bc-3daf-4d33-b8f1-afba480fc36b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Supplier PN" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8af4d61b-9f04-4720-93c0-906b6a16a46d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Temperature" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "260c9484-903e-4fac-a85e-9a5adc5f30f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c9767be5-db0a-449c-b3ee-798b9d5fdb70")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Voltage" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8e1833a4-ddf1-4699-aa31-70f6636869f6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Mounting" "SMD"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5dfc60b9-824b-4b23-9f96-419c5d6cc209")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Availability" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c744662f-a7ad-4764-9428-9b96d1209352")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "CREATOR" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1ce9feab-c272-45fd-9da8-65dc005fbddc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Check_prices" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a6d53b2c-f114-4ae2-85cb-98b027b337c5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "75a33ce6-edf7-450a-af96-aa9709fe37f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5f6cecf7-c0bb-4702-aa0e-8d75c514cbed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MF" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "81fe5a73-0e40-4ce6-89a8-756037ba035d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MP" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5ecf1ca4-1ec5-45ff-900b-26fc4481b846")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "PARTREV" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ab1b83f1-4835-46cd-82c8-376d1e510aa9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Price" "0.006USD"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d7222cd2-a036-4d2e-b704-9312d1ef02e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "STANDARD" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "baec94a2-e27c-4716-b233-ad042156e7a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d8c82dcb-9f71-4e1d-afe6-8736b0bb2991")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "VERIFIER" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f3a26960-22e9-4609-b785-6b4ffdc80f92")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ce7da99a-5d5a-4bc3-a18d-35cee454146f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8df8bb66-f09c-431e-90a6-03f9040637e5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Stock" "70324515"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1aa3f669-bc02-48d2-8d78-46a7a22a4c09")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Process" "SMT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ac264e4c-2de8-4ed2-aadc-ae2bb95e078b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Minimum Qty" "20"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e3a95a02-93d0-4ef1-9f64-7a18dea6c447")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Attrition Qty" "10"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4f117365-3cae-454d-948d-9454fe827261")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c7b9517b-e44e-4abd-88f5-ebf58c975426")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c9ea9e5e-c808-4da1-9417-50d218451426")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part" "CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8a6f56ef-83ab-4bee-a712-1a461e188226")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Voltage Rated" "50V"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c1148cb2-3cb6-4073-80c8-b2164097e1b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "844d6417-5740-45c1-8221-8c41a8357e73")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "05d94e16-a648-440b-bee1-6241898eb3a7")
 			(effects
 				(font
 					(size 1 1)
@@ -42211,161 +42385,87 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(solder_mask_margin 0.038)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.28 -0.71)
-			(end 1.08 -0.71)
+			(start 1.4 -0.6)
+			(end -1.4 -0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
+			(layer "B.CrtYd")
 			(uuid "29ae3155-54d3-44c6-b18d-2773cc42de87")
 		)
 		(fp_line
-			(start -0.28 -0.71)
-			(end -1.08 -0.71)
+			(start -1.4 -0.6)
+			(end -1.4 0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
-			(uuid "55fcef84-d8f9-447d-9588-54dfbfd69115")
-		)
-		(fp_line
-			(start -1.39 -0.4)
-			(end -1.39 0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "381147d7-e227-40b0-aa5e-8fe1939eaa40")
-		)
-		(fp_line
-			(start 1.39 0.4)
-			(end 1.39 -0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "394e0053-d521-4f3f-8122-ccdad165f5f0")
-		)
-		(fp_line
-			(start 0.28 0.71)
-			(end 1.08 0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
+			(layer "B.CrtYd")
 			(uuid "e10d7954-b481-4171-9ef7-7818bb9144a9")
 		)
 		(fp_line
-			(start -0.28 0.71)
-			(end -1.08 0.71)
+			(start 1.4 0.6)
+			(end 1.4 -0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
-			(uuid "21a3b0fe-4b66-4837-a7f8-d7a1c12d169a")
+			(layer "B.CrtYd")
+			(uuid "381147d7-e227-40b0-aa5e-8fe1939eaa40")
 		)
-		(fp_arc
-			(start 1.08 -0.71)
-			(mid 1.299203 -0.619203)
-			(end 1.39 -0.4)
+		(fp_line
+			(start -1.4 0.6)
+			(end 1.4 0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
-			(uuid "28169cc4-f39f-4053-aa50-9ea663469bba")
-		)
-		(fp_arc
-			(start -1.39 -0.4)
-			(mid -1.299203 -0.619203)
-			(end -1.08 -0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "2818e35c-a640-44a3-8980-d5f805a3a60f")
-		)
-		(fp_arc
-			(start 1.39 0.4)
-			(mid 1.299203 0.619203)
-			(end 1.08 0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "689a560a-3fd6-4ad1-b595-ae045c300720")
-		)
-		(fp_arc
-			(start -1.08 0.71)
-			(mid -1.299203 0.619203)
-			(end -1.39 0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "0652d831-3420-4d77-8493-cf571c66e4c4")
-		)
-		(fp_circle
-			(center -0.8 -0.4)
-			(end -0.77 -0.4)
-			(stroke
-				(width 0.06)
-				(type solid)
-			)
-			(fill no)
-			(layer "B.SilkS")
-			(uuid "620c4286-24f4-4eb0-8e12-a1c37bd5e09c")
+			(layer "B.CrtYd")
+			(uuid "55fcef84-d8f9-447d-9588-54dfbfd69115")
 		)
 		(fp_line
 			(start 0.8 -0.4)
 			(end -0.8 -0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "753bf921-f349-4d63-b9dd-f9de7521a6a5")
 		)
 		(fp_line
 			(start -0.8 -0.4)
 			(end -0.8 0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "fd2bd346-6351-4606-ab24-f1c7c33a3e18")
 		)
 		(fp_line
 			(start 0.8 0.4)
 			(end 0.8 -0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "2136530f-e86a-45b3-bee1-58869b4540df")
 		)
 		(fp_line
 			(start -0.8 0.4)
 			(end 0.8 0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "c9e03015-c62d-4bde-b691-88296f9b4e14")
 		)
 		(fp_text user "${REFERENCE}"
@@ -42374,30 +42474,32 @@
 			(uuid "d59894fd-ad03-483e-8d8b-2a20a22319e4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.4 0.4)
+					(thickness 0.06)
 				)
 				(justify mirror)
 			)
 		)
-		(pad "1" smd rect
-			(at -0.7 0 90)
-			(size 0.8 0.9)
+		(pad "1" smd roundrect
+			(at -0.78 0 90)
+			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net "LOGIC_GND")
 			(pintype "passive")
 			(uuid "c7283a19-e92b-4a49-a6fe-d2cf37358f9d")
 		)
-		(pad "2" smd rect
-			(at 0.7 0 90)
-			(size 0.8 0.9)
+		(pad "2" smd roundrect
+			(at 0.78 0 90)
+			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net "LOGIC_3V3")
 			(pintype "passive")
 			(uuid "2aca7134-daa9-42db-9fd9-e4a25a85e267")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_3RD_PARTY}/EasyEDA.3dshapes/C0603_L1.6-W0.8-H0.8.wrl"
+		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -50661,7 +50763,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C3018562.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -50675,7 +50777,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "+/-10%, 50V, X7R, MLCC"
+		(property "Description" "50V 100nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -50689,7 +50791,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "KEMET(基美)"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -50885,7 +50987,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Tolerance" ""
+		(property "Tolerance" "±10%"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -51039,7 +51141,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Price" ""
+		(property "Price" "0.006USD"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -51123,6 +51225,161 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "891f6e85-fc9c-4f1f-bbd4-7c072c4dfe7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Stock" "70324515"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6374e123-f37b-4653-ae94-7e71d71c9963")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Process" "SMT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "03397866-7f2c-402a-a0eb-97b99f6aacba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Minimum Qty" "20"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "07572067-360a-4210-9f3f-9983293ad0b9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Attrition Qty" "10"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "93b9439e-8069-4889-ad25-526828ad59f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "675937c8-7ae3-4614-bca2-6c4d3dbc4684")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "db3f4f6b-26eb-4101-bb74-91cf8420d3b9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part" "CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "571d35ea-46a9-465a-994d-5f470dd9f305")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Voltage Rated" "50V"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "276c93b3-34ef-46dc-8f71-fb2da39f50f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "dd55c05b-ba48-4298-a034-b7ede389328b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c87b5d1a-692e-40eb-a1bc-b7ee73e6bdb3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/aab92cb8-5217-4791-940e-e74fdcb80ebe")
 		(sheetname "/")
 		(sheetfile "IOT_LC.kicad_sch")
@@ -51232,9 +51489,8 @@
 			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "LOGIC_5V")
-			(pinfunction "1_1")
-			(pintype "unspecified")
+			(net "unconnected-(C101-Pad1)")
+			(pintype "passive")
 			(uuid "01a000a7-651a-4d10-89df-6b311b9fd7f9")
 		)
 		(pad "2" smd roundrect
@@ -51242,9 +51498,8 @@
 			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "LOGIC_GND")
-			(pinfunction "2_2")
-			(pintype "unspecified")
+			(net "unconnected-(C101-Pad2)")
+			(pintype "passive")
 			(uuid "7cb08866-144f-44a8-b8b7-dc1ee35ab240")
 		)
 		(embedded_fonts no)
@@ -57063,13 +57318,16 @@
 			)
 		)
 	)
-	(footprint "EasyEDA:C0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "8823ceea-2aa9-4a4d-9473-d1fe30e09282")
 		(at 138 73.65 -90)
+		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "capacitor")
 		(property "Reference" "C108"
-			(at 0 4 90)
+			(at -0.3 1.7 90)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "dec6a0d3-cd9b-4209-842b-248174c976ac")
 			(effects
 				(font
@@ -57080,7 +57338,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 -4 90)
+			(at 0 -1.43 90)
 			(layer "B.Fab")
 			(uuid "f845753c-e36e-4b1f-8ca5-b1a5fe33e734")
 			(effects
@@ -57091,35 +57349,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2181816.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
 			(at 0 0 90)
+			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "881f526a-0cf0-4085-8204-7e40c217ac31")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Description" "+/-10%, 16V, X7R, MLCC"
-			(at 0 0 90)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "26119451-e90a-4905-9ac3-96fc0309be2b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "LCSC Part" ""
-			(at 0 0 90)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "35320ccb-3936-458a-8d33-9a9f7174a165")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -57128,12 +57363,26 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "KEMET(基美)"
+		(property "Description" "50V 100nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f5b406ca-ba93-4970-80d7-fd88eda2dd14")
+			(uuid "26119451-e90a-4905-9ac3-96fc0309be2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3f627d33-88bf-4479-8780-a13e52e78c64")
 			(effects
 				(font
 					(size 1 1)
@@ -57143,375 +57392,11 @@
 			)
 		)
 		(property "MPN" "C0603C104K4RACTU"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "2753f07d-3966-42ec-98bd-175d3cdb9fd0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Field10" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "c76d543a-6e21-4642-80a6-e3d85e4679ca")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Field9" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "5cb9a31d-7a22-4894-ab05-a6a90cca9be5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Notes" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "a9a4d470-f40e-4374-855d-8e5c7578a6f6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Part Type" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "817570a8-0ef1-4ac7-89c9-c87788b98646")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Priority" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "0ac18cc4-0a4d-4eb9-9023-fe7e9eaf3251")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Rating" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "5fb61243-941c-4f0c-a1b1-985d47f3235a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "SKU" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "e192ae0f-2e60-4e94-9480-b03463bfec5a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Status" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "4b7d4df0-e5ee-4295-bc31-f2f1257b2869")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Supplier" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "22ef6d41-ac6d-4d86-8847-785ffb86c522")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Supplier PN" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "85ccbdce-3d50-4358-89cf-d4da73e5346c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Temperature" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "cbd078dd-2fe9-491d-902c-661a0e0a3629")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Tolerance" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "fdc3e6d8-ed57-4d0f-aa41-a7e292be147b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Voltage" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "97bde2fc-8f5e-40ae-98d4-ee099298c0c7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Mounting" "SMD"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "83a5d132-30b0-4200-9e8c-13713dd3f8f6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Availability" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "33f3d185-cbae-4310-9343-5d1c96ac48c8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "CREATOR" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "4c76b823-8451-47e9-82f2-9df73a4a337d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Check_prices" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "7c2f2212-7c0d-4d03-9368-3298952756d3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "4705e575-ae3e-4d21-9dcf-4a5b7a304909")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "54ed4907-c54f-4029-9930-31923d29c461")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MF" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "b34e45c6-8066-487d-93b6-fa43c73564dd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MP" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "19a01266-b53b-4c49-b466-15c64d4ed7e5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "PARTREV" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "ea9f53ab-89a8-48bf-8f96-764bcbc3a5aa")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Price" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "0b7e7e7b-3ff7-4532-817d-bab92f0efe45")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "STANDARD" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "676ce03d-a593-42d7-94fd-574072d4660e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "5ab86783-f414-4ddc-8597-dfa91ac5e53c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "VERIFIER" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "d4f7628c-100c-47bf-bfa5-54b2fbf6aa77")
+			(uuid "bcbe7598-272b-4188-97a7-af247ff0ea8c")
 			(effects
 				(font
 					(size 1 1)
@@ -57525,7 +57410,539 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a4f15833-24c4-426e-b50c-611c8d75004a")
+			(uuid "3371c950-6ec2-46d6-868e-10a6965047a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Field10" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "297f8b88-8193-46da-8492-9cec5b374384")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Field9" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d92f732c-b77d-4343-bf6b-aa2c3a775740")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Notes" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ad4e1db7-b615-4966-937e-771adc98cab2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part Type" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "52cc3f24-6c49-47ac-b2e5-b0bd22df1d81")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Priority" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "192bf044-0d1b-4724-85cb-e9ecbfd105a1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Rating" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "dcd52842-79bc-4d4e-a4fd-750111b789c6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "SKU" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2d2e273a-2b2c-41e2-921c-39a480f1dfa5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Status" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ce6e02c2-0820-469e-9de5-043718ba26ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Supplier" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ecdf6e02-904f-4ef1-b883-6bb2d1f20bd9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Supplier PN" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2aacec62-a406-4180-86f5-afccb6cf0397")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Temperature" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "824409c0-2775-4deb-9b68-23c3dcb0b391")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "eeb93031-a10f-411a-93e8-4665ffeddcd9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Voltage" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2e220ebc-cf30-4d05-99fe-01cadc293f4a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Mounting" "SMD"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5c5de9d7-067b-43d2-b60b-0990ee352aed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Availability" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2b3bd8a5-4b6e-401b-9fe5-520e182d951d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "CREATOR" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "522e54f6-fa69-48b5-8e8e-e77ceecc313c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Check_prices" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3170f13a-2af7-4f7f-97ee-6cc1d2cf1f6c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0b6716ec-0294-4a78-9deb-54cc94721ddc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7577a868-8b04-423c-b305-36e623f86f4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MF" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d79e83ea-48f1-4134-9ef6-f3685058bde6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MP" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4662ca4b-8b58-40c5-a60d-280f10a306a7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "PARTREV" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1ffa7767-a22b-4064-a5ef-cf7fb6b960bb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Price" "0.006USD"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "664c6f71-0134-40e1-b27e-99fbfd158e20")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "STANDARD" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6652a86d-5621-4f10-96aa-71fe1c437ae0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c94a78ed-1ebc-4783-99e3-67ed2a4cb086")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "VERIFIER" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "93aa4734-b308-4082-b9ea-a7a1f84e0334")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2c558e14-7f85-4a06-baf5-f7c9cbffcc4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "45387e8e-e28f-440b-845b-e39330b9171c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Stock" "70324515"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bc479204-6982-4303-adbe-0b2dc31b9a8e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Process" "SMT"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "52227389-70c6-4fb2-9717-c9b36fb5e2fc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Minimum Qty" "20"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ab19441e-c17c-4edb-bc0b-4388d58a3234")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Attrition Qty" "10"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "64439295-4b52-4455-80e7-fa01b462329d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "678968bd-bd9e-4a93-b7a6-64c0a4be16be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8e73207b-a31d-425b-a738-f3ad4e13bf4f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part" "CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4c547a3c-d250-45b1-9626-135f9fe73b87")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Voltage Rated" "50V"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e3ccc7ad-2896-4c5d-b6b3-ed59bb3442e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5633781d-2985-4511-a9e0-a999e79ec8fe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "90a3d2fc-b2dd-4ab2-ae7c-e7a9d499ca0e")
 			(effects
 				(font
 					(size 1 1)
@@ -57544,161 +57961,87 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(solder_mask_margin 0.038)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.28 0.71)
-			(end -1.08 0.71)
+			(start -1.4 0.6)
+			(end 1.4 0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
+			(layer "B.CrtYd")
 			(uuid "de18b9c4-4a39-41a7-b236-b0975bb89246")
 		)
 		(fp_line
-			(start 0.28 0.71)
-			(end 1.08 0.71)
+			(start 1.4 0.6)
+			(end 1.4 -0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
+			(layer "B.CrtYd")
 			(uuid "94b69984-ee16-4e8a-9725-66c820d37386")
 		)
 		(fp_line
-			(start 1.39 0.4)
-			(end 1.39 -0.4)
+			(start -1.4 -0.6)
+			(end -1.4 0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
-			(uuid "3a731ac3-8c6a-40b8-919e-b887bccc1989")
-		)
-		(fp_line
-			(start -1.39 -0.4)
-			(end -1.39 0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "368f8b91-add3-4ebc-9b9a-5e2f94a5e43d")
-		)
-		(fp_line
-			(start -0.28 -0.71)
-			(end -1.08 -0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "23d33a65-aa54-4074-a394-d31133f5127b")
-		)
-		(fp_line
-			(start 0.28 -0.71)
-			(end 1.08 -0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
+			(layer "B.CrtYd")
 			(uuid "a1a51a35-4d57-42ca-8461-1cf36dc4e8d4")
 		)
-		(fp_arc
-			(start -1.08 0.71)
-			(mid -1.299203 0.619203)
-			(end -1.39 0.4)
+		(fp_line
+			(start 1.4 -0.6)
+			(end -1.4 -0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
-			(uuid "b1c7a181-cfca-4bd8-ac9b-e3410116c706")
-		)
-		(fp_arc
-			(start 1.39 0.4)
-			(mid 1.299203 0.619203)
-			(end 1.08 0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f4c8fa9f-cc64-4b2e-b36c-a4b48c222a2f")
-		)
-		(fp_arc
-			(start -1.39 -0.4)
-			(mid -1.299203 -0.619203)
-			(end -1.08 -0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "2823275a-f381-468f-866c-7404ebdad071")
-		)
-		(fp_arc
-			(start 1.08 -0.71)
-			(mid 1.299203 -0.619203)
-			(end 1.39 -0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "df6810b7-42c4-49fe-abb3-68828a525b18")
-		)
-		(fp_circle
-			(center -0.8 -0.4)
-			(end -0.77 -0.4)
-			(stroke
-				(width 0.06)
-				(type solid)
-			)
-			(fill no)
-			(layer "B.SilkS")
-			(uuid "6d1c3729-8395-4b3a-8e61-0e0a8a4662fa")
+			(layer "B.CrtYd")
+			(uuid "23d33a65-aa54-4074-a394-d31133f5127b")
 		)
 		(fp_line
 			(start -0.8 0.4)
 			(end 0.8 0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "b588b8da-a8d7-4cba-8520-23a1b3393519")
 		)
 		(fp_line
 			(start 0.8 0.4)
 			(end 0.8 -0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "c67f5b12-0bb4-48da-b3c0-1b7166fad7df")
 		)
 		(fp_line
 			(start -0.8 -0.4)
 			(end -0.8 0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "3b6126b3-3cb4-472b-989d-fc27401b9ca3")
 		)
 		(fp_line
 			(start 0.8 -0.4)
 			(end -0.8 -0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "b943bf40-6a9f-4022-96d0-a6cfd1ada38d")
 		)
 		(fp_text user "${REFERENCE}"
@@ -57707,30 +58050,32 @@
 			(uuid "71da9f8f-35fb-4024-b6f5-6b5560e44972")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.4 0.4)
+					(thickness 0.06)
 				)
 				(justify mirror)
 			)
 		)
-		(pad "1" smd rect
-			(at -0.7 0 270)
-			(size 0.8 0.9)
+		(pad "1" smd roundrect
+			(at -0.78 0 270)
+			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net "LOGIC_GND")
 			(pintype "passive")
 			(uuid "0e40af22-3c8f-4c67-9829-95e8660f09fd")
 		)
-		(pad "2" smd rect
-			(at 0.7 0 270)
-			(size 0.8 0.9)
+		(pad "2" smd roundrect
+			(at 0.78 0 270)
+			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net "LOGIC_3V3")
 			(pintype "passive")
 			(uuid "21d5f78c-ddc2-4f4c-90b2-09ca29dfff7d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_3RD_PARTY}/EasyEDA.3dshapes/C0603_L1.6-W0.8-H0.8.wrl"
+		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -69368,13 +69713,16 @@
 			)
 		)
 	)
-	(footprint "EasyEDA:C0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "abe02da2-cd2a-49db-bf22-f46d48bb6f9b")
 		(at 144.31 66.36)
+		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "capacitor")
 		(property "Reference" "C408"
-			(at 0.43 1.7 0)
+			(at -0.3 1.7 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "0821e205-4b97-4094-aaf7-03276dbd94a5")
 			(effects
 				(font
@@ -69385,7 +69733,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 -4 0)
+			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "401ba25f-b475-47a0-978c-e69effaeb9d6")
 			(effects
@@ -69396,35 +69744,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2181816.pdf"
-			(at 0 0 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
+			(at 0 0 180)
+			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "c7925b2b-fad4-4116-845f-a74ca455f069")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Description" "+/-10%, 16V, X7R, MLCC"
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "78ea144b-961e-4163-b70b-230ebdb03549")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "LCSC Part" ""
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "d1354ca7-cf8c-4802-b44d-3534a2b4d232")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -69433,12 +69758,26 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "KEMET(基美)"
+		(property "Description" "50V 100nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "2d9eaf20-9d72-41d0-85f2-3b6977ac91a9")
+			(uuid "78ea144b-961e-4163-b70b-230ebdb03549")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4343aaa9-19e5-417e-852c-8ddd277407d7")
 			(effects
 				(font
 					(size 1 1)
@@ -69448,193 +69787,11 @@
 			)
 		)
 		(property "MPN" "C0603C104K4RACTU"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "429aca28-d04a-4443-bd3f-bfd41413e1a6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Mounting" "SMD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "b0b99511-5819-4807-bb69-bbe02f9d49f6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Availability" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "4e28e406-0148-45e1-9665-389508c8c772")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "CREATOR" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "2b0461d8-0711-4c67-a36a-fc4a16bfb445")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Check_prices" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "498f68f0-97ba-4326-820b-51d4cc31dff9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "06669600-0016-4582-bcce-0afd3296c1a7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "4fd115a3-554b-4b4b-99d9-140cc0f8a637")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MF" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "ca4bbc69-87b6-4a9f-981d-bdb7da65b21c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MP" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "9a9bed7e-4389-463f-b544-093fd38452dc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "PARTREV" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "f329a8ca-4632-4f24-a2d2-dad80a43030e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Price" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "4e654a32-c5d6-4c76-8494-af64b9b2fbb8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "STANDARD" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "98a163b2-a5dc-4a70-8cbb-7b7f82073ecc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "8ac93468-d884-4dc8-b148-6747a378e4be")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "VERIFIER" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "8f2e053f-86d5-4572-9ed5-89cc5aec8c8e")
+			(uuid "ae9a8d24-045d-43df-9c89-07bf118baa02")
 			(effects
 				(font
 					(size 1 1)
@@ -69648,7 +69805,371 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "055d4237-780b-40c4-8fae-ee00b1383497")
+			(uuid "cb84c8b9-dcbd-4aea-b3a7-478677b947ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Mounting" "SMD"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1e764039-2875-4561-9016-cfd8738fd4fe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Availability" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3fd55cfe-29a5-4743-a10a-94a88be94fc8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "CREATOR" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4ea5f303-b0b4-4afc-b3ba-31649ba97c92")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Check_prices" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8aa21152-d75f-4a34-8049-d65631edf75f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6c5e9a3d-b6a2-4554-961e-146b99ed0ce0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d99a3dd3-b4c8-4476-b109-d445fc8e03e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MF" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "976587bc-d757-4ba4-b698-cabe1b820a75")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MP" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6d5adcb9-1e32-46f5-9b54-4c034c33a790")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "PARTREV" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "de93b102-3ea9-4519-8533-42018ab69c38")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Price" "0.006USD"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b9d669c0-1469-425d-a9bc-e819a11a1deb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "STANDARD" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "46511c89-b458-4291-8cfb-fba7c82b5565")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "766540c2-d885-440f-935f-edfb36b674ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "VERIFIER" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "aa128058-3bd9-4bb8-b1ef-801cd0c965a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cd4538f4-bc70-47fa-a002-4711d05160ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "83af765f-76d1-48db-bfcf-4a36bd237b15")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Stock" "70324515"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8cd95866-2888-4e43-bb57-eaef82dee633")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Process" "SMT"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "797dd283-b534-46e7-989e-bbdb8113c495")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Minimum Qty" "20"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f06258f5-8721-4e83-b820-5f418bf8a5b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Attrition Qty" "10"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "eebc5dd5-c778-4663-890f-ced41e0cf3ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5b9f3d95-7d6d-4710-9b10-91d2ebd3e903")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "12607e04-2265-4c91-8f52-2b898fe53c87")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a05e5293-5c1d-4d00-bd50-a1d72bb52ac0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Voltage Rated" "50V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "01d1e32b-6ba5-4ad1-a91b-3f7d391bb450")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b07ff074-7537-4bca-87bc-ed45a4397549")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "997e5714-3347-4a79-9e92-87d77c56dbcc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a12bc80a-809e-4ad7-b60c-b521c3edf923")
 			(effects
 				(font
 					(size 1 1)
@@ -69667,161 +70188,87 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(solder_mask_margin 0.038)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.39 -0.4)
-			(end -1.39 0.4)
+			(start -1.4 -0.6)
+			(end -1.4 0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
-			(uuid "e03d819b-7297-4931-bca5-b7800da3a39f")
-		)
-		(fp_line
-			(start -0.28 -0.71)
-			(end -1.08 -0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "3ee1dece-0042-4b6d-a824-512dd593d8fa")
-		)
-		(fp_line
-			(start -0.28 0.71)
-			(end -1.08 0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
+			(layer "B.CrtYd")
 			(uuid "86485bc4-3748-45d3-b211-b60883d1ee29")
 		)
 		(fp_line
-			(start 0.28 -0.71)
-			(end 1.08 -0.71)
+			(start -1.4 0.6)
+			(end 1.4 0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
-			(uuid "3115033f-52d7-4770-b227-267d69cec1e2")
-		)
-		(fp_line
-			(start 0.28 0.71)
-			(end 1.08 0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
+			(layer "B.CrtYd")
 			(uuid "c52dba0c-d9f3-4ebd-a5ab-abf4569dc19a")
 		)
 		(fp_line
-			(start 1.39 0.4)
-			(end 1.39 -0.4)
+			(start 1.4 -0.6)
+			(end -1.4 -0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
+			(layer "B.CrtYd")
+			(uuid "3ee1dece-0042-4b6d-a824-512dd593d8fa")
+		)
+		(fp_line
+			(start 1.4 0.6)
+			(end 1.4 -0.6)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(layer "B.CrtYd")
 			(uuid "eb0bb62e-5c56-4d60-b135-4dda6eed3ba5")
-		)
-		(fp_arc
-			(start -1.39 -0.4)
-			(mid -1.299203 -0.619203)
-			(end -1.08 -0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "207cafd0-d1f6-4ad2-b7a2-026c150430a3")
-		)
-		(fp_arc
-			(start -1.08 0.71)
-			(mid -1.299203 0.619203)
-			(end -1.39 0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "0cff452a-ba95-45e7-87dd-e2c02311c164")
-		)
-		(fp_arc
-			(start 1.08 -0.71)
-			(mid 1.299203 -0.619203)
-			(end 1.39 -0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "4adeb8e1-9aec-41ca-a754-88688036d251")
-		)
-		(fp_arc
-			(start 1.39 0.4)
-			(mid 1.299203 0.619203)
-			(end 1.08 0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "cd24474b-4479-4406-8ec7-474baa721dd9")
-		)
-		(fp_circle
-			(center -0.8 -0.4)
-			(end -0.77 -0.4)
-			(stroke
-				(width 0.06)
-				(type solid)
-			)
-			(fill no)
-			(layer "B.SilkS")
-			(uuid "e8dd9b29-b873-4fa1-b4d8-137a55b70e82")
 		)
 		(fp_line
 			(start -0.8 -0.4)
 			(end -0.8 0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "1afd08de-f293-499c-848f-f8f1cbad5575")
 		)
 		(fp_line
 			(start -0.8 0.4)
 			(end 0.8 0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "786bc280-da6d-41fd-9955-48dbe8cedb22")
 		)
 		(fp_line
 			(start 0.8 -0.4)
 			(end -0.8 -0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "d152856a-341b-4e0f-b515-5ab728c37325")
 		)
 		(fp_line
 			(start 0.8 0.4)
 			(end 0.8 -0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "3e2a10a0-5c54-4ae2-a156-b535545211f7")
 		)
 		(fp_text user "${REFERENCE}"
@@ -69830,30 +70277,32 @@
 			(uuid "68b37887-d957-4398-bb7b-3b2236759158")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.4 0.4)
+					(thickness 0.06)
 				)
 				(justify mirror)
 			)
 		)
-		(pad "1" smd rect
-			(at -0.7 0)
-			(size 0.8 0.9)
+		(pad "1" smd roundrect
+			(at -0.78 0)
+			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net "LOGIC_3V3")
 			(pintype "passive")
 			(uuid "a819cbb7-9850-458a-9a18-80e77aa97831")
 		)
-		(pad "2" smd rect
-			(at 0.7 0)
-			(size 0.8 0.9)
+		(pad "2" smd roundrect
+			(at 0.78 0)
+			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net "LOGIC_GND")
 			(pintype "passive")
 			(uuid "e0cce6c3-07fc-4be9-921a-91027e93089a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_3RD_PARTY}/EasyEDA.3dshapes/C0603_L1.6-W0.8-H0.8.wrl"
+		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -72904,12 +73353,12 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+	(footprint "PCM_JLCPCB:SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR"
 		(layer "B.Cu")
 		(uuid "bf4d5c47-d9e1-47e8-bcf7-154a437a972b")
 		(at 141.45 57.975 -90)
-		(descr "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR footprint")
-		(tags "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR footprint C626179")
+		(descr "SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR footprint")
+		(tags "SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR footprint C32677")
 		(property "Reference" "D126"
 			(at 0 3.53 90)
 			(layer "B.SilkS")
@@ -72923,7 +73372,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "SM712"
+		(property "Value" "PSM712-LF-T7"
 			(at 0 -3.53 90)
 			(layer "B.Fab")
 			(uuid "7dbd4e3f-9c6a-43c2-a0c9-1f41a96e8c30")
@@ -72935,7 +73384,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308281515_hongjiacheng-SM712_C7420375.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811061632_ProTek-Devices-PSM712-LF-T7_C32677.pdf"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -72948,7 +73397,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "12A 15V 300W Bidirectional SOT-23 ESD and Surge Protection (TVS/ESD) ROHS"
+		(property "Description" "19V 13.3V 12V SOT-23 ESD and Surge Protection (TVS/ESD) ROHS"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -72961,12 +73410,12 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C7420375"
-			(at 0 0 90)
+		(property "LCSC" "C32677"
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a7e8031c-9931-47ad-8d5a-8e5d10ecc625")
+			(uuid "a8a3a87e-1996-4cc1-9f54-d95835918bcb")
 			(effects
 				(font
 					(size 1 1)
@@ -72975,12 +73424,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Stock" "204080"
-			(at 0 0 90)
+		(property "Stock" "189896"
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "e3f3d754-c751-459f-a3c6-1565c64b6ad2")
+			(uuid "55b7fca3-e948-43e7-9274-1b3b098bb4ea")
 			(effects
 				(font
 					(size 1 1)
@@ -72989,12 +73438,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Price" "0.066USD"
-			(at 0 0 90)
+		(property "Price" "0.304USD"
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "51a8b23b-9074-4d82-a21b-12af6efd0dcb")
+			(uuid "04c884b6-4b85-4c4f-a797-4cb39f2cb1b0")
 			(effects
 				(font
 					(size 1 1)
@@ -73004,11 +73453,11 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "0d03ebc6-227c-4bd6-bbe5-14c52a92036f")
+			(uuid "d5b44707-89f0-4d80-8d6e-f7cdd3127b77")
 			(effects
 				(font
 					(size 1 1)
@@ -73018,11 +73467,11 @@
 			)
 		)
 		(property "Minimum Qty" "5"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "340186f7-745b-4140-8b98-cdc0134d8539")
+			(uuid "d34cb464-3b05-4b03-82eb-0d96b1a4f148")
 			(effects
 				(font
 					(size 1 1)
@@ -73031,12 +73480,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Attrition Qty" "4"
-			(at 0 0 90)
+		(property "Attrition Qty" "0"
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "9486d636-7991-403f-b6bb-6d5bb7057d7a")
+			(uuid "1dfde58f-0df1-4abe-bfe7-1a073365b4ce")
 			(effects
 				(font
 					(size 1 1)
@@ -73045,12 +73494,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Class" "Preferred Component"
-			(at 0 0 90)
+		(property "Class" "Basic Component"
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c3bee1f8-67d9-4d63-b71f-b39d65b26c07")
+			(uuid "8de6f1e4-7218-4f90-8fb9-e10bd8abd1e2")
 			(effects
 				(font
 					(size 1 1)
@@ -73059,12 +73508,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Category" "TVS/Fuse/Board Level Protection,ESD Protection Devices"
-			(at 0 0 90)
+		(property "Category" "Circuit Protection,TVS"
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "43a546d8-7ee7-489a-b1d2-ab2fbfc00470")
+			(uuid "c0686ba2-0bc5-4472-beef-5c51c880e13c")
 			(effects
 				(font
 					(size 1 1)
@@ -73073,12 +73522,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "hongjiacheng"
-			(at 0 0 90)
+		(property "Manufacturer" "ProTek Devices"
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "93113699-4ef8-4ac8-8b09-070bb1ce9087")
+			(uuid "be5425fb-f4be-4835-afad-7f688550eb99")
 			(effects
 				(font
 					(size 1 1)
@@ -73087,12 +73536,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Part" "SM712"
-			(at 0 0 90)
+		(property "Part" "PSM712-LF-T7"
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "5916e87f-75ab-45b4-9fe4-bf208c5ff097")
+			(uuid "9ae91585-2e31-470d-bdfe-d353a57e9bb4")
 			(effects
 				(font
 					(size 1 1)
@@ -73102,11 +73551,11 @@
 			)
 		)
 		(property "Junction Capacitance(Cj)@1Mhz" "45pF"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c0dde641-ce82-47e5-8dc5-3a71809569d0")
+			(uuid "a9fe3f7e-9d6a-4920-9e2e-bcfce44f74d1")
 			(effects
 				(font
 					(size 1 1)
@@ -73115,12 +73564,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Reverse Stand-Off Voltage (Vrwm)" "7V;12V"
-			(at 0 0 90)
+		(property "Reverse Stand-Off Voltage (Vrwm)" "12V"
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c35d633d-5a63-4e4a-9930-b0a7894156c4")
+			(uuid "8b64965e-6f62-4677-aa3c-dd2a805ff2df")
 			(effects
 				(font
 					(size 1 1)
@@ -73130,11 +73579,11 @@
 			)
 		)
 		(property "Contact Discharge Vesd" "±30kV"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f1ae6c18-5c63-46dc-ad34-3de80560e53b")
+			(uuid "e7518470-807f-40d9-9ee4-c0cf9227d0a8")
 			(effects
 				(font
 					(size 1 1)
@@ -73144,11 +73593,11 @@
 			)
 		)
 		(property "Polarity" "Bi-Directional"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "bad4cacf-fd69-42fc-80cb-3976715fdfed")
+			(uuid "c05f4eb3-5ca0-4fef-a8d5-c37ac6370504")
 			(effects
 				(font
 					(size 1 1)
@@ -73158,11 +73607,11 @@
 			)
 		)
 		(property "Reverse Leakage Current" "0.1uA"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "cbbad3c6-5ef6-4fc8-9ba7-e1f361619c3f")
+			(uuid "45408498-c6a3-4735-b61b-8588ec41ee5a")
 			(effects
 				(font
 					(size 1 1)
@@ -73172,11 +73621,11 @@
 			)
 		)
 		(property "Breakdown Voltage (Vbr)" "7.5V;13.5V"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "96515bd7-2a17-41b6-95bd-97983ee75183")
+			(uuid "f9920426-d730-44a1-99fa-4d4dc2c614f6")
 			(effects
 				(font
 					(size 1 1)
@@ -73186,11 +73635,11 @@
 			)
 		)
 		(property "Number Of Lines" "2"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "1cc09085-d199-45ff-bdfd-fbd9afbf0dba")
+			(uuid "4a93b15e-2668-49e7-8de7-bc96c05a3b91")
 			(effects
 				(font
 					(size 1 1)
@@ -73200,11 +73649,11 @@
 			)
 		)
 		(property "Peak Pulse Power(Ppp)@8/20Us" "300W"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "67b5d8be-0090-4967-8f93-b45da910e8f1")
+			(uuid "e76a47e1-f363-48a5-83f8-7ef512add59a")
 			(effects
 				(font
 					(size 1 1)
@@ -73214,11 +73663,11 @@
 			)
 		)
 		(property "Peak Pulse Current(Ipp)@8/20Us" "12A"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "6773be9a-1371-4226-a690-2f40147ba4e3")
+			(uuid "c9f03e4e-87e5-475e-be43-e18052132b4f")
 			(effects
 				(font
 					(size 1 1)
@@ -73228,11 +73677,11 @@
 			)
 		)
 		(property "Clamping Voltage@Ipp" "15V"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "148c705c-29ff-4d59-be5b-e219521cd346")
+			(uuid "c43a37e2-03b5-4845-9ce6-813747b2f74d")
 			(effects
 				(font
 					(size 1 1)
@@ -73242,11 +73691,39 @@
 			)
 		)
 		(property "Operating Temperature" "-55°C~125°C"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "4ee96574-6811-4b5e-bb9c-fc2fdc15e30d")
+			(uuid "022635b3-124e-4304-83b5-7112dae138e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Maximum Clamping Voltage" "19V"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6e30227e-82e9-4649-86ee-c8dd47136dd7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Breakdown Voltage" "13.3V"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4700e210-9d04-4eb9-9769-b8bf3020168d")
 			(effects
 				(font
 					(size 1 1)
@@ -73261,14 +73738,14 @@
 		(units
 			(unit
 				(name "A")
-				(pins "1" "3" "2")
+				(pins "1" "2" "3")
 			)
 		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.73 1.53)
-			(end -0.73 0.49)
+			(start -0.86 1.53)
+			(end -0.86 0.49)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -73277,18 +73754,18 @@
 			(uuid "49b42b78-af3a-49e2-97f8-72568d10f3ff")
 		)
 		(fp_line
-			(start 0.73 1.53)
-			(end -0.73 1.53)
+			(start 0.86 1.53)
+			(end -0.86 1.53)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "176b0643-828d-434f-8a42-9a1b48eb2c1b")
+			(uuid "e408814d-6879-42e6-9d9b-ffb398a00c50")
 		)
 		(fp_line
-			(start 0.73 0.46)
-			(end 0.73 -0.46)
+			(start 0.86 0.46)
+			(end 0.86 -0.46)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -73297,8 +73774,18 @@
 			(uuid "9e67a26b-1beb-4547-86b0-de4f0f406172")
 		)
 		(fp_line
-			(start -0.73 -1.53)
-			(end -0.73 -0.49)
+			(start -0.86 -1.53)
+			(end -0.86 -0.49)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "176b0643-828d-434f-8a42-9a1b48eb2c1b")
+		)
+		(fp_line
+			(start 0.86 -1.53)
+			(end -0.86 -1.53)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -73306,19 +73793,9 @@
 			(layer "B.SilkS")
 			(uuid "98f97718-962c-45e0-9b2f-f960a947a063")
 		)
-		(fp_line
-			(start 0.73 -1.53)
-			(end -0.73 -1.53)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e408814d-6879-42e6-9d9b-ffb398a00c50")
-		)
 		(fp_circle
-			(center 1 -1.5)
-			(end 1.03 -1.5)
+			(center 1.25 -1.5)
+			(end 1.28 -1.5)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -73328,18 +73805,8 @@
 			(uuid "557741c4-cf6e-4f98-950d-c5a543db2ae9")
 		)
 		(fp_line
-			(start -0.75 1.5)
-			(end -0.75 -1.5)
-			(stroke
-				(width 0.05)
-				(type default)
-			)
-			(layer "B.CrtYd")
-			(uuid "ca554730-2c7e-441b-83ba-ddac09a874b8")
-		)
-		(fp_line
-			(start 0.75 1.5)
-			(end -0.75 1.5)
+			(start -1 1.5)
+			(end -1 -1.5)
 			(stroke
 				(width 0.05)
 				(type default)
@@ -73348,8 +73815,8 @@
 			(uuid "34bd37a0-0d11-4e96-8413-7e7a532993d5")
 		)
 		(fp_line
-			(start -0.75 -1.5)
-			(end 0.75 -1.5)
+			(start 1 1.5)
+			(end -1 1.5)
 			(stroke
 				(width 0.05)
 				(type default)
@@ -73358,8 +73825,18 @@
 			(uuid "d5474b03-db10-4d8e-8404-6d7be85755a6")
 		)
 		(fp_line
-			(start 0.75 -1.5)
-			(end 0.75 1.5)
+			(start -1 -1.5)
+			(end 1 -1.5)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(layer "B.CrtYd")
+			(uuid "ca554730-2c7e-441b-83ba-ddac09a874b8")
+		)
+		(fp_line
+			(start 1 -1.5)
+			(end 1 1.5)
 			(stroke
 				(width 0.05)
 				(type default)
@@ -73368,8 +73845,8 @@
 			(uuid "8c2411f9-882f-4439-b235-242f8370421d")
 		)
 		(fp_circle
-			(center 1.46 -1.1)
-			(end 1.56 -1.1)
+			(center 1.65 -0.95)
+			(end 1.75 -0.95)
 			(stroke
 				(width 0.2)
 				(type solid)
@@ -73391,37 +73868,37 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at 1 -0.95 270)
-			(size 1.25 0.7)
+			(at 1.1 -0.95 270)
+			(size 1.04 0.53)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "RS485_B")
-			(pinfunction "1_1")
+			(pinfunction "A1_1")
 			(pintype "unspecified")
 			(uuid "d82b2ee3-a9a8-49f0-bb0e-b0628f6a9cb9")
 		)
 		(pad "2" smd roundrect
-			(at 1 0.95 270)
-			(size 1.25 0.7)
+			(at 1.1 0.95 270)
+			(size 1.04 0.53)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "RS485_A")
-			(pinfunction "2_2")
+			(pinfunction "A1_2")
 			(pintype "unspecified")
 			(uuid "e6d3e846-d2b0-49d4-b087-c60dee284cfc")
 		)
 		(pad "3" smd roundrect
-			(at -1 0 270)
-			(size 1.25 0.7)
+			(at -1.1 0 270)
+			(size 1.04 0.53)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "LOGIC_GND")
-			(pinfunction "3_3")
+			(pinfunction "K_3")
 			(pintype "unspecified")
 			(uuid "7a315690-999a-4fa5-b0e6-8dd69f2e1c3b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR.step"
+		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -73429,7 +73906,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -180)
+				(xyz 0 0 -90)
 			)
 		)
 	)
@@ -89081,13 +89558,16 @@
 			)
 		)
 	)
-	(footprint "EasyEDA:C0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "fe170852-e889-438a-b57b-f1bd25f8c5fb")
 		(at 118.558116 85.07 90)
+		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "capacitor")
 		(property "Reference" "C403"
-			(at 3.44 -0.01 90)
+			(at -0.3 1.7 90)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "5355b994-51e2-4160-84cf-0d7e090eb63a")
 			(effects
 				(font
@@ -89098,7 +89578,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 0 -4 90)
+			(at 0 -1.43 90)
 			(layer "B.Fab")
 			(uuid "43b1e330-2b9d-4ce4-93b9-27823f74c79e")
 			(effects
@@ -89109,35 +89589,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C7419418.pdf"
-			(at 0 0 90)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+			(at 0 0 270)
+			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "371c868b-0c47-4bf7-a2cc-7941acc86a5b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Description" "+/-10%, 16V, X7R, MLCC"
-			(at 0 0 90)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "41678856-b6ec-4ed4-b0e9-530b4c36f150")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "LCSC Part" ""
-			(at 0 0 90)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "5f9c838c-e96a-44f3-a396-b4eaf43f5f2f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -89146,12 +89603,26 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "8f4f65e7-bea9-41c0-8d23-449c1d87a32e")
+			(uuid "41678856-b6ec-4ed4-b0e9-530b4c36f150")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "77427988-ab24-4e2d-a68d-35df378524bc")
 			(effects
 				(font
 					(size 1 1)
@@ -89161,375 +89632,11 @@
 			)
 		)
 		(property "MPN" "FCC0603B105K160CT"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "1f73ad18-d501-4d1d-9372-bd7a53949bd5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Field10" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c89e56d1-c25b-4492-b742-f0b295c9225a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Field9" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "d3e17667-f086-405e-b16e-f16989af2f25")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Notes" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "c9d828c3-72d9-4e61-b103-48bd156ff0eb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Part Type" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "a8c251a6-3cda-49d2-b98c-886bd95d13b2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Priority" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "12563315-55e3-405d-b2c0-51c59172a7e4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Rating" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "66bacdea-8fab-4ecb-8f9f-43e42c19d3ed")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "SKU" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "25ea41ea-feb9-4027-bdc7-84998934803c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Status" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "cc3835e8-af39-4a30-a805-61c808b7514b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Supplier" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "7ad0523c-1962-477b-924a-bfe0dfd91deb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Supplier PN" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "3735cea5-092b-4f30-8925-9b6324f7fd9e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Temperature" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "b776b297-3036-43fd-a4bd-636fbf205386")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Tolerance" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "a724f68f-7c05-47f2-af93-e86ace538508")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Voltage" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "72200afe-5b10-48a1-a31f-b2bbc01b5d6b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Mounting" "SMD"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "285b9f91-a6e9-43b7-aa94-c775018aa05d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Availability" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "e23dba40-fb12-4e48-913a-3289513cfb9d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "CREATOR" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "e67deb5d-a347-46e1-bffc-5093ee9f87c1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Check_prices" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "6b057636-d673-4493-9441-3871bacde998")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "e0642c9b-eac8-4bd5-8382-1f4a795d71b3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "40596d3f-730a-4374-89b0-d848ff35f44a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MF" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "a276f7a0-6e95-46fb-a17b-5254a3d48319")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MP" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "9a27aaf6-4e7e-4272-bfc7-903e7ba2214f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "PARTREV" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "945eee08-627b-4faa-8e39-97643b078d51")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Price" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "134722b9-f6bc-472a-b0bb-91438ead8251")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "STANDARD" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "e0c57a57-7920-4068-9bdd-2e45afb53e81")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "1a0ae413-fa64-4a7d-a6db-8e54d6ce447c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "VERIFIER" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "8ff2060c-7b56-40bd-b622-14cf5677da0c")
+			(uuid "e9be9245-2e0a-49f2-9468-fc2d326e4d43")
 			(effects
 				(font
 					(size 1 1)
@@ -89543,7 +89650,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "3fbe727d-6656-4595-8d04-627a3a85e39c")
+			(uuid "78dbb2c2-c4db-495f-9018-667b7c8f7b9e")
 			(effects
 				(font
 					(size 1 1)
@@ -89552,6 +89659,539 @@
 				(justify mirror)
 			)
 		)
+		(property "Field10" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d95b5494-e94a-4539-818d-6e0f21486116")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Field9" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f15726a5-e8fc-4f1a-81eb-36565cfff116")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Notes" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "32a9f1da-c5fe-4218-aa1a-c0357e24360b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part Type" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "240a8853-0eea-4eff-a905-6212c94500e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Priority" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "350e5865-1206-4a1b-846b-d70c777bc346")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Rating" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fceb975f-c529-4fde-a98e-49278fca28e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "SKU" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fe32c257-d283-40e8-9acc-6ca1b6864b75")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Status" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ee8ee0dc-2b3d-4912-898e-3db2763bfe36")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Supplier" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c8ebc526-ef62-4855-8a59-ada6d46f911b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Supplier PN" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2838b776-d42d-4afd-a830-cb4510e7c724")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Temperature" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0b75f162-56c8-4051-bc4c-cd6f187a27d4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8f3c5bc7-575b-4581-bf6a-c5b6d9b4cb09")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Voltage" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "527eaef3-fb48-4d49-90bd-2621e33d240e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Mounting" "SMD"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5e03aaae-7f35-44dd-8f0c-ba3f593bafd7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Availability" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5b46a731-f967-4e3f-aebf-9eaeff659a35")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "CREATOR" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4152fd46-66f2-4f2f-84e5-23bf08600ae6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Check_prices" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ea4d924b-4b9c-4940-89db-99d487890d9e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e99f90c1-f6c9-4f7e-8934-0fe05251078d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6747c9f4-e58f-4830-b359-b22f8f333187")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MF" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "54ef137a-3ec8-4d20-9c26-b40f52fe1d30")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MP" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c047d800-ca6b-4c1e-a916-224fd5f6d19c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "PARTREV" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7a4981be-d2d7-426d-98c0-c2e979059c54")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Price" "0.008USD"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4f4531ba-571c-41ce-bef3-f12c0284f73f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "STANDARD" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "be5d1fa2-66ab-4f0a-88e5-86ba7ca4fdc5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "38e7d5ac-c36b-4875-8127-606da50c0add")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "VERIFIER" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a78848d9-ab90-468c-8725-526c18609d34")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c346bcec-6392-47bb-9fc1-d87bac8ef015")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8197a309-5f01-46bf-a431-9444961e56f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Stock" "11535980"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d048514c-5dfc-4f9f-b542-4f65768ce05a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Process" "SMT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "81786e89-dcef-492c-aa1e-98911ddd6b22")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Minimum Qty" "20"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6f8f0016-f893-4255-84e1-a29d67a1e55a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Attrition Qty" "10"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "46cad24f-fe6d-4ad1-94b8-4b1ee1e6aece")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ea180eb7-9d67-4aa5-9258-918e0e0c0fe0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "71f3d352-1a26-4056-9e2a-d9367e63a73a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Part" "CL10A105KB8NNNC"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2b8c7eaa-c820-46a7-89ec-c21ddf8a9420")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Voltage Rated" "50V"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "783d74aa-b096-407b-8c36-4e836d4cdc65")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Capacitance" "1uF"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "52cdffa6-9615-42ca-8d5f-8ea2675e3776")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Temperature Coefficient" "X5R"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "00cf5b1e-a579-4f48-8624-4b9dda4af232")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/81bda3c5-8da8-4689-b951-f121c28ad54f")
 		(sheetname "/")
 		(sheetfile "IOT_LC.kicad_sch")
@@ -89561,161 +90201,87 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(solder_mask_margin 0.038)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.28 -0.71)
-			(end 1.08 -0.71)
+			(start 1.4 -0.6)
+			(end -1.4 -0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
-			(uuid "603f4b2f-c7fd-4306-a63f-e673bb57afca")
-		)
-		(fp_line
-			(start -0.28 -0.71)
-			(end -1.08 -0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "d1977e0d-2b81-40d4-a501-e70aeecb683f")
-		)
-		(fp_line
-			(start -1.39 -0.4)
-			(end -1.39 0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "ebf7cb09-f5cf-4253-9d5b-65d48a8ac6e2")
-		)
-		(fp_line
-			(start 1.39 0.4)
-			(end 1.39 -0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "0af50923-336a-460a-9cc1-5dc09483600e")
-		)
-		(fp_line
-			(start 0.28 0.71)
-			(end 1.08 0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
+			(layer "B.CrtYd")
 			(uuid "aa892845-e337-4085-900f-269bb89b39aa")
 		)
 		(fp_line
-			(start -0.28 0.71)
-			(end -1.08 0.71)
+			(start -1.4 -0.6)
+			(end -1.4 0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
-			(uuid "c424902b-3acc-4c36-a242-1162f03f6093")
+			(layer "B.CrtYd")
+			(uuid "0af50923-336a-460a-9cc1-5dc09483600e")
 		)
-		(fp_arc
-			(start 1.08 -0.71)
-			(mid 1.299203 -0.619203)
-			(end 1.39 -0.4)
+		(fp_line
+			(start 1.4 0.6)
+			(end 1.4 -0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
-			(uuid "8755d063-b454-4a8a-83ff-5e0a5b99b41a")
+			(layer "B.CrtYd")
+			(uuid "ebf7cb09-f5cf-4253-9d5b-65d48a8ac6e2")
 		)
-		(fp_arc
-			(start -1.39 -0.4)
-			(mid -1.299203 -0.619203)
-			(end -1.08 -0.71)
+		(fp_line
+			(start -1.4 0.6)
+			(end 1.4 0.6)
 			(stroke
-				(width 0.25)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.SilkS")
-			(uuid "c2278dab-455b-4def-b9c2-f894e69819d9")
-		)
-		(fp_arc
-			(start 1.39 0.4)
-			(mid 1.299203 0.619203)
-			(end 1.08 0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c51ee01a-cd20-4805-8f47-153c62a7dfd8")
-		)
-		(fp_arc
-			(start -1.08 0.71)
-			(mid -1.299203 0.619203)
-			(end -1.39 0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "0bdbc481-236b-40f6-aa48-c6c83e36f7ad")
-		)
-		(fp_circle
-			(center -0.8 -0.4)
-			(end -0.77 -0.4)
-			(stroke
-				(width 0.06)
-				(type solid)
-			)
-			(fill no)
-			(layer "B.SilkS")
-			(uuid "f040fe7c-2a41-4f73-844a-5d17c0416c8d")
+			(layer "B.CrtYd")
+			(uuid "d1977e0d-2b81-40d4-a501-e70aeecb683f")
 		)
 		(fp_line
 			(start 0.8 -0.4)
 			(end -0.8 -0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "ee3be514-b07a-4732-bb39-23b5db49f65f")
 		)
 		(fp_line
 			(start -0.8 -0.4)
 			(end -0.8 0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "8662639d-b3f2-4f04-a023-44e1fbcf0413")
 		)
 		(fp_line
 			(start 0.8 0.4)
 			(end 0.8 -0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "2c470767-7e2e-4729-b972-8bbfb676ee6e")
 		)
 		(fp_line
 			(start -0.8 0.4)
 			(end 0.8 0.4)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.CrtYd")
+			(layer "B.Fab")
 			(uuid "a9cb7385-ba68-4641-bc77-703b40e466af")
 		)
 		(fp_text user "${REFERENCE}"
@@ -89724,32 +90290,32 @@
 			(uuid "9d563561-5b90-4571-b4c2-d5c760e1fb32")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.4 0.4)
+					(thickness 0.06)
 				)
 				(justify mirror)
 			)
 		)
-		(pad "1" smd rect
-			(at -0.7 0 90)
-			(size 0.8 0.9)
+		(pad "1" smd roundrect
+			(at -0.78 0 90)
+			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net "LOGIC_GND")
-			(pinfunction "1_1")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "71616872-1900-4e70-9223-0fab151bf9d5")
 		)
-		(pad "2" smd rect
-			(at 0.7 0 90)
-			(size 0.8 0.9)
+		(pad "2" smd roundrect
+			(at 0.78 0 90)
+			(size 0.9 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net "LOGIC_3V3")
-			(pinfunction "2_2")
-			(pintype "unspecified")
+			(pintype "passive")
 			(uuid "fda0c204-ce3f-44b2-a62e-9051b05f2e9e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_3RD_PARTY}/EasyEDA.3dshapes/C0603_L1.6-W0.8-H0.8.wrl"
+		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
 			(offset
 				(xyz 0 0 0)
 			)
