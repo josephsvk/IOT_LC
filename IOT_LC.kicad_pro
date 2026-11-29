@@ -97,38 +97,6 @@
         [
           "courtyards_overlap|141045000|111855000|2201326a-28a4-45c7-821a-d5e9eef407a2|64f7d6fb-65fb-4332-b973-c1a318dd7f05",
           "double mountings"
-        ],
-        [
-          "pth_inside_courtyard|138150000|115680000|f710503d-fcf3-4616-88a0-200a29b1e562|2201326a-28a4-45c7-821a-d5e9eef407a2",
-          "double mountings"
-        ],
-        [
-          "pth_inside_courtyard|138150000|136000000|d914fa53-b6e4-4be5-b3cb-e89477d97ba9|2201326a-28a4-45c7-821a-d5e9eef407a2",
-          "double mountings"
-        ],
-        [
-          "pth_inside_courtyard|141500000|128100000|d8c7a278-b44b-450a-ae07-d77ba8840e40|64f7d6fb-65fb-4332-b973-c1a318dd7f05",
-          "double mountings"
-        ],
-        [
-          "pth_inside_courtyard|141500000|136100000|6663af12-89fb-46dc-abbc-d87289489ab9|64f7d6fb-65fb-4332-b973-c1a318dd7f05",
-          "double mountings"
-        ],
-        [
-          "pth_inside_courtyard|96450000|118220000|dac26fbf-d688-43b0-9a99-df6deabd265e|2201326a-28a4-45c7-821a-d5e9eef407a2",
-          "double mountings"
-        ],
-        [
-          "pth_inside_courtyard|96450000|136000000|34e63945-6237-4e91-93d8-70eeaac98a57|2201326a-28a4-45c7-821a-d5e9eef407a2",
-          "double mountings"
-        ],
-        [
-          "pth_inside_courtyard|96500000|115300000|ad5648a6-73b8-4f68-a477-ac521a7c9b8b|64f7d6fb-65fb-4332-b973-c1a318dd7f05",
-          "double mountings"
-        ],
-        [
-          "pth_inside_courtyard|96500000|136100000|d2edc753-6709-47c0-9a3a-fdb4eef80fbd|64f7d6fb-65fb-4332-b973-c1a318dd7f05",
-          "double mountings"
         ]
       ],
       "meta": {
