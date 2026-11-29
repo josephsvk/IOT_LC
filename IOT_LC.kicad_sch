@@ -21380,6 +21380,18 @@
 		)
 	)
 	(rectangle
+		(start 307.34 248.92)
+		(end 431.8 429.26)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0718d333-241a-4bdd-9870-bd7789b630c7")
+	)
+	(rectangle
 		(start 22.606 350.266)
 		(end 180.086 401.066)
 		(stroke
@@ -21675,7 +21687,7 @@
 	)
 	(text "0-60V OUT LINE \nRADIUS"
 		(exclude_from_sim no)
-		(at 478.79 621.03 0)
+		(at 382.27 257.81 0)
 		(effects
 			(font
 				(size 3 3)
@@ -21920,7 +21932,7 @@
 		(uuid "00cc35a5-f20d-4e80-be43-76d2fd9c5aad")
 	)
 	(junction
-		(at 440.69 739.14)
+		(at 344.17 375.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0154c719-23b1-47d1-8118-8329e76e627c")
@@ -21932,7 +21944,7 @@
 		(uuid "0173a91e-47c4-4880-9249-81d3561f3c33")
 	)
 	(junction
-		(at 459.74 750.57)
+		(at 363.22 387.35)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "02373fb1-7409-4959-813f-901c29d98cfd")
@@ -21944,7 +21956,7 @@
 		(uuid "0525db19-0d51-433a-8eba-a13789903626")
 	)
 	(junction
-		(at 491.49 717.55)
+		(at 394.97 354.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "068065ad-88ce-442a-b3e7-c809a70d7e72")
@@ -21956,7 +21968,7 @@
 		(uuid "06e3098d-8a42-44e6-8b27-310e3466bd04")
 	)
 	(junction
-		(at 491.49 735.33)
+		(at 394.97 372.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "073a6be1-ca67-4601-8c4d-01f805286499")
@@ -22082,7 +22094,7 @@
 		(uuid "2a381ce6-b006-494c-b152-626039fb104a")
 	)
 	(junction
-		(at 491.49 750.57)
+		(at 394.97 387.35)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2a3eb3af-f187-4052-8de8-082b226d454d")
@@ -22124,7 +22136,7 @@
 		(uuid "31f93179-7fd5-4783-b7fd-f8c16ecfb311")
 	)
 	(junction
-		(at 440.69 735.33)
+		(at 344.17 372.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3318666e-8e1f-41aa-a494-ffd0d0cf7fe4")
@@ -22172,7 +22184,7 @@
 		(uuid "41cf8a2d-3647-4b6a-a63b-052aa19b8d83")
 	)
 	(junction
-		(at 440.69 641.35)
+		(at 344.17 278.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4367e2ca-0458-442c-8a4b-0c0451625220")
@@ -22280,7 +22292,7 @@
 		(uuid "6664bf0c-5742-4177-897f-0590b03298f7")
 	)
 	(junction
-		(at 459.74 684.53)
+		(at 363.22 321.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "681d1f6b-2836-497f-8885-30b74c45930d")
@@ -22334,7 +22346,7 @@
 		(uuid "798e09ac-949f-4423-9adb-39f53f5f1d0e")
 	)
 	(junction
-		(at 459.74 669.29)
+		(at 363.22 306.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a2bd944-19a9-483d-b28f-8068e698152f")
@@ -22400,7 +22412,7 @@
 		(uuid "8b879e38-8861-445d-9803-5abc2c2cd03e")
 	)
 	(junction
-		(at 440.69 637.54)
+		(at 344.17 274.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8dd82f47-c6df-4bed-98a7-54f658ae8e6c")
@@ -22466,7 +22478,7 @@
 		(uuid "9cf38f00-7d28-434a-af62-1f177cba7c5b")
 	)
 	(junction
-		(at 440.69 673.1)
+		(at 344.17 309.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9dcf9cca-1e6d-4009-9e60-40672f5c1a46")
@@ -22490,13 +22502,13 @@
 		(uuid "a78f631a-6835-4f4d-9081-ce1dabbfe257")
 	)
 	(junction
-		(at 491.49 669.29)
+		(at 394.97 306.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a7b04e4c-9a36-46df-b3bf-b65aa4bb4002")
 	)
 	(junction
-		(at 440.69 706.12)
+		(at 344.17 342.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a82e129a-9808-4444-ba6f-aa5e84da2691")
@@ -22514,7 +22526,7 @@
 		(uuid "a9ce16cb-14c8-4715-a192-31f78f0b7717")
 	)
 	(junction
-		(at 491.49 652.78)
+		(at 394.97 289.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a9cff981-fae6-465c-8307-05d9f66acd33")
@@ -22586,7 +22598,7 @@
 		(uuid "bc826528-bdc5-48be-9a56-37ce2719ea1b")
 	)
 	(junction
-		(at 491.49 684.53)
+		(at 394.97 321.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c01fe849-2ffa-452a-af53-1af545eff569")
@@ -22610,7 +22622,7 @@
 		(uuid "c4b1a04f-4003-4b16-941c-12e04c45d59e")
 	)
 	(junction
-		(at 459.74 652.78)
+		(at 363.22 289.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c505c6c8-74df-46ed-ac6d-de39376894bf")
@@ -22622,7 +22634,7 @@
 		(uuid "c5bd31dc-2dbf-4b2a-87b5-a2c618bd011f")
 	)
 	(junction
-		(at 459.74 735.33)
+		(at 363.22 372.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c7d37845-8969-4c66-a73a-97048eaa3451")
@@ -22634,7 +22646,7 @@
 		(uuid "c9ed8d95-dd85-4943-8cd8-23d68e1d10a7")
 	)
 	(junction
-		(at 491.49 637.54)
+		(at 394.97 274.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cb82afad-e545-42b6-87f5-6ccfb6ebede1")
@@ -22712,13 +22724,13 @@
 		(uuid "dca793a7-969b-459a-bc4d-b0d9105219aa")
 	)
 	(junction
-		(at 440.69 669.29)
+		(at 344.17 306.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dd1014ba-2510-4a8f-a217-740f251b7585")
 	)
 	(junction
-		(at 459.74 637.54)
+		(at 363.22 274.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ddffb4d8-1566-4682-85eb-5e6cb4d08a51")
@@ -22760,19 +22772,19 @@
 		(uuid "ed2c0d4e-dcfe-4fbf-bbbf-0857ecb06da9")
 	)
 	(junction
-		(at 491.49 702.31)
+		(at 394.97 339.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eed8524f-970f-4e58-a5df-7ed337ada69b")
 	)
 	(junction
-		(at 440.69 702.31)
+		(at 344.17 339.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef674a9e-b032-47d2-974b-4b4b80e80fd0")
 	)
 	(junction
-		(at 459.74 717.55)
+		(at 363.22 354.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f082e60a-82ed-448e-a3b0-4b3e57ce5233")
@@ -22808,7 +22820,7 @@
 		(uuid "f7563639-593c-45cd-9b5d-063dd5a8df95")
 	)
 	(junction
-		(at 459.74 702.31)
+		(at 363.22 339.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fc67c572-3988-437b-b52b-66c10c75aff8")
@@ -22847,7 +22859,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 652.78) (xy 504.19 652.78)
+			(xy 394.97 289.56) (xy 407.67 289.56)
 		)
 		(stroke
 			(width 0)
@@ -22857,7 +22869,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 684.53) (xy 459.74 687.07)
+			(xy 363.22 321.31) (xy 363.22 323.85)
 		)
 		(stroke
 			(width 0)
@@ -22907,7 +22919,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 750.57) (xy 441.96 750.57)
+			(xy 344.17 387.35) (xy 345.44 387.35)
 		)
 		(stroke
 			(width 0)
@@ -22937,7 +22949,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 684.53) (xy 463.55 684.53)
+			(xy 363.22 321.31) (xy 367.03 321.31)
 		)
 		(stroke
 			(width 0)
@@ -22957,7 +22969,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 739.14) (xy 440.69 750.57)
+			(xy 344.17 375.92) (xy 344.17 387.35)
 		)
 		(stroke
 			(width 0)
@@ -23027,7 +23039,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 735.33) (xy 443.23 735.33)
+			(xy 344.17 372.11) (xy 346.71 372.11)
 		)
 		(stroke
 			(width 0)
@@ -23077,7 +23089,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 641.35) (xy 440.69 652.78)
+			(xy 344.17 278.13) (xy 344.17 289.56)
 		)
 		(stroke
 			(width 0)
@@ -23117,7 +23129,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 717.55) (xy 504.19 717.55)
+			(xy 394.97 354.33) (xy 407.67 354.33)
 		)
 		(stroke
 			(width 0)
@@ -23347,7 +23359,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 652.78) (xy 463.55 652.78)
+			(xy 363.22 289.56) (xy 367.03 289.56)
 		)
 		(stroke
 			(width 0)
@@ -23367,7 +23379,7 @@
 	)
 	(wire
 		(pts
-			(xy 425.45 637.54) (xy 440.69 637.54)
+			(xy 328.93 274.32) (xy 344.17 274.32)
 		)
 		(stroke
 			(width 0)
@@ -23397,7 +23409,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 669.29) (xy 463.55 669.29)
+			(xy 363.22 306.07) (xy 367.03 306.07)
 		)
 		(stroke
 			(width 0)
@@ -23427,7 +23439,7 @@
 	)
 	(wire
 		(pts
-			(xy 450.85 637.54) (xy 459.74 637.54)
+			(xy 354.33 274.32) (xy 363.22 274.32)
 		)
 		(stroke
 			(width 0)
@@ -23577,7 +23589,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 750.57) (xy 459.74 753.11)
+			(xy 363.22 387.35) (xy 363.22 389.89)
 		)
 		(stroke
 			(width 0)
@@ -23677,7 +23689,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 637.54) (xy 440.69 641.35)
+			(xy 344.17 274.32) (xy 344.17 278.13)
 		)
 		(stroke
 			(width 0)
@@ -23757,7 +23769,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 702.31) (xy 440.69 706.12)
+			(xy 344.17 339.09) (xy 344.17 342.9)
 		)
 		(stroke
 			(width 0)
@@ -23787,7 +23799,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 669.29) (xy 491.49 673.1)
+			(xy 394.97 306.07) (xy 394.97 309.88)
 		)
 		(stroke
 			(width 0)
@@ -24157,7 +24169,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 735.33) (xy 463.55 735.33)
+			(xy 363.22 372.11) (xy 367.03 372.11)
 		)
 		(stroke
 			(width 0)
@@ -24267,7 +24279,7 @@
 	)
 	(wire
 		(pts
-			(xy 449.58 652.78) (xy 459.74 652.78)
+			(xy 353.06 289.56) (xy 363.22 289.56)
 		)
 		(stroke
 			(width 0)
@@ -24507,7 +24519,7 @@
 	)
 	(wire
 		(pts
-			(xy 450.85 735.33) (xy 459.74 735.33)
+			(xy 354.33 372.11) (xy 363.22 372.11)
 		)
 		(stroke
 			(width 0)
@@ -24517,7 +24529,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 750.57) (xy 463.55 750.57)
+			(xy 363.22 387.35) (xy 367.03 387.35)
 		)
 		(stroke
 			(width 0)
@@ -24527,7 +24539,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 746.76) (xy 491.49 750.57)
+			(xy 394.97 383.54) (xy 394.97 387.35)
 		)
 		(stroke
 			(width 0)
@@ -24667,7 +24679,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 702.31) (xy 463.55 702.31)
+			(xy 363.22 339.09) (xy 367.03 339.09)
 		)
 		(stroke
 			(width 0)
@@ -24777,7 +24789,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 637.54) (xy 443.23 637.54)
+			(xy 344.17 274.32) (xy 346.71 274.32)
 		)
 		(stroke
 			(width 0)
@@ -24987,7 +24999,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 669.29) (xy 504.19 669.29)
+			(xy 394.97 306.07) (xy 407.67 306.07)
 		)
 		(stroke
 			(width 0)
@@ -24997,7 +25009,7 @@
 	)
 	(wire
 		(pts
-			(xy 449.58 717.55) (xy 459.74 717.55)
+			(xy 353.06 354.33) (xy 363.22 354.33)
 		)
 		(stroke
 			(width 0)
@@ -25147,7 +25159,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 652.78) (xy 441.96 652.78)
+			(xy 344.17 289.56) (xy 345.44 289.56)
 		)
 		(stroke
 			(width 0)
@@ -25167,7 +25179,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 750.57) (xy 504.19 750.57)
+			(xy 394.97 387.35) (xy 407.67 387.35)
 		)
 		(stroke
 			(width 0)
@@ -25287,7 +25299,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 735.33) (xy 504.19 735.33)
+			(xy 394.97 372.11) (xy 407.67 372.11)
 		)
 		(stroke
 			(width 0)
@@ -25607,7 +25619,7 @@
 	)
 	(wire
 		(pts
-			(xy 450.85 669.29) (xy 459.74 669.29)
+			(xy 354.33 306.07) (xy 363.22 306.07)
 		)
 		(stroke
 			(width 0)
@@ -25647,7 +25659,7 @@
 	)
 	(wire
 		(pts
-			(xy 449.58 684.53) (xy 459.74 684.53)
+			(xy 353.06 321.31) (xy 363.22 321.31)
 		)
 		(stroke
 			(width 0)
@@ -25827,7 +25839,7 @@
 	)
 	(wire
 		(pts
-			(xy 425.45 669.29) (xy 440.69 669.29)
+			(xy 328.93 306.07) (xy 344.17 306.07)
 		)
 		(stroke
 			(width 0)
@@ -25837,7 +25849,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 684.53) (xy 504.19 684.53)
+			(xy 394.97 321.31) (xy 407.67 321.31)
 		)
 		(stroke
 			(width 0)
@@ -25907,7 +25919,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 702.31) (xy 504.19 702.31)
+			(xy 394.97 339.09) (xy 407.67 339.09)
 		)
 		(stroke
 			(width 0)
@@ -25967,7 +25979,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 706.12) (xy 440.69 717.55)
+			(xy 344.17 342.9) (xy 344.17 354.33)
 		)
 		(stroke
 			(width 0)
@@ -25987,7 +25999,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 637.54) (xy 463.55 637.54)
+			(xy 363.22 274.32) (xy 367.03 274.32)
 		)
 		(stroke
 			(width 0)
@@ -26087,7 +26099,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 735.33) (xy 491.49 739.14)
+			(xy 394.97 372.11) (xy 394.97 375.92)
 		)
 		(stroke
 			(width 0)
@@ -26157,7 +26169,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 702.31) (xy 443.23 702.31)
+			(xy 344.17 339.09) (xy 346.71 339.09)
 		)
 		(stroke
 			(width 0)
@@ -26247,7 +26259,7 @@
 	)
 	(wire
 		(pts
-			(xy 449.58 750.57) (xy 459.74 750.57)
+			(xy 353.06 387.35) (xy 363.22 387.35)
 		)
 		(stroke
 			(width 0)
@@ -26277,7 +26289,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 637.54) (xy 491.49 641.35)
+			(xy 394.97 274.32) (xy 394.97 278.13)
 		)
 		(stroke
 			(width 0)
@@ -26437,7 +26449,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 673.1) (xy 440.69 684.53)
+			(xy 344.17 309.88) (xy 344.17 321.31)
 		)
 		(stroke
 			(width 0)
@@ -26647,7 +26659,7 @@
 	)
 	(wire
 		(pts
-			(xy 425.45 702.31) (xy 440.69 702.31)
+			(xy 328.93 339.09) (xy 344.17 339.09)
 		)
 		(stroke
 			(width 0)
@@ -26657,7 +26669,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 669.29) (xy 443.23 669.29)
+			(xy 344.17 306.07) (xy 346.71 306.07)
 		)
 		(stroke
 			(width 0)
@@ -26667,7 +26679,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 684.53) (xy 441.96 684.53)
+			(xy 344.17 321.31) (xy 345.44 321.31)
 		)
 		(stroke
 			(width 0)
@@ -26707,7 +26719,7 @@
 	)
 	(wire
 		(pts
-			(xy 450.85 702.31) (xy 459.74 702.31)
+			(xy 354.33 339.09) (xy 363.22 339.09)
 		)
 		(stroke
 			(width 0)
@@ -26737,7 +26749,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 669.29) (xy 440.69 673.1)
+			(xy 344.17 306.07) (xy 344.17 309.88)
 		)
 		(stroke
 			(width 0)
@@ -26747,7 +26759,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 717.55) (xy 459.74 720.09)
+			(xy 363.22 354.33) (xy 363.22 356.87)
 		)
 		(stroke
 			(width 0)
@@ -26777,7 +26789,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 680.72) (xy 491.49 684.53)
+			(xy 394.97 317.5) (xy 394.97 321.31)
 		)
 		(stroke
 			(width 0)
@@ -26897,7 +26909,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 648.97) (xy 491.49 652.78)
+			(xy 394.97 285.75) (xy 394.97 289.56)
 		)
 		(stroke
 			(width 0)
@@ -26987,7 +26999,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 702.31) (xy 491.49 706.12)
+			(xy 394.97 339.09) (xy 394.97 342.9)
 		)
 		(stroke
 			(width 0)
@@ -27107,7 +27119,7 @@
 	)
 	(wire
 		(pts
-			(xy 425.45 735.33) (xy 440.69 735.33)
+			(xy 328.93 372.11) (xy 344.17 372.11)
 		)
 		(stroke
 			(width 0)
@@ -27147,7 +27159,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 637.54) (xy 504.19 637.54)
+			(xy 394.97 274.32) (xy 407.67 274.32)
 		)
 		(stroke
 			(width 0)
@@ -27337,7 +27349,7 @@
 	)
 	(wire
 		(pts
-			(xy 491.49 713.74) (xy 491.49 717.55)
+			(xy 394.97 350.52) (xy 394.97 354.33)
 		)
 		(stroke
 			(width 0)
@@ -27437,7 +27449,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 735.33) (xy 440.69 739.14)
+			(xy 344.17 372.11) (xy 344.17 375.92)
 		)
 		(stroke
 			(width 0)
@@ -27767,7 +27779,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 652.78) (xy 459.74 655.32)
+			(xy 363.22 289.56) (xy 363.22 292.1)
 		)
 		(stroke
 			(width 0)
@@ -27817,7 +27829,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 717.55) (xy 463.55 717.55)
+			(xy 363.22 354.33) (xy 367.03 354.33)
 		)
 		(stroke
 			(width 0)
@@ -27977,7 +27989,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 717.55) (xy 441.96 717.55)
+			(xy 344.17 354.33) (xy 345.44 354.33)
 		)
 		(stroke
 			(width 0)
@@ -28138,7 +28150,7 @@
 		(uuid "26678ac9-0fb8-4ad3-b9a9-10ea4506675f")
 	)
 	(label "OS_Capitatum"
-		(at 425.45 702.31 180)
+		(at 328.93 339.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28148,7 +28160,7 @@
 		(uuid "28b7d947-010f-4bc9-9464-3076c4c071b0")
 	)
 	(label "OUT_OS_Capitatum"
-		(at 477.52 782.32 180)
+		(at 381 419.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28178,7 +28190,7 @@
 		(uuid "3195baaf-c9c8-4281-8de8-fd48aaec010b")
 	)
 	(label "OUT_OS_Trapenzium"
-		(at 504.19 652.78 0)
+		(at 407.67 289.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28252,7 +28264,7 @@
 		)
 	)
 	(label "IN_OS_Trapenzium"
-		(at 504.19 637.54 0)
+		(at 407.67 274.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28272,7 +28284,7 @@
 		(uuid "473b898f-708f-40e4-993a-5990b2dc94a8")
 	)
 	(label "OS_Trapezoideum"
-		(at 425.45 669.29 180)
+		(at 328.93 306.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28282,7 +28294,7 @@
 		(uuid "4ef87587-fea6-4a57-b680-8a09c117118d")
 	)
 	(label "OS_Trapenzium"
-		(at 425.45 637.54 180)
+		(at 328.93 274.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28302,7 +28314,7 @@
 		(uuid "52ca4b3c-e439-437e-b79f-3aeca821fae1")
 	)
 	(label "OUT_OS_Hamatum"
-		(at 477.52 787.4 180)
+		(at 381 424.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28312,7 +28324,7 @@
 		(uuid "542c4f07-9efd-4b3d-8a5b-faabb79c71bc")
 	)
 	(label "OUT_OS_Trapezoideum"
-		(at 504.19 684.53 0)
+		(at 407.67 321.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28352,7 +28364,7 @@
 		(uuid "5ea16abd-84e4-4079-acee-c3d8608765c1")
 	)
 	(label "IN_OS_Trapenzium"
-		(at 477.52 769.62 180)
+		(at 381 406.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28384,7 +28396,7 @@
 		)
 	)
 	(label "IN_OS_Capitatum"
-		(at 504.19 702.31 0)
+		(at 407.67 339.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28404,7 +28416,7 @@
 		(uuid "6a96b387-ec04-44ee-b0bc-4f733e5ae0ef")
 	)
 	(label "OUT_OS_Capitatum"
-		(at 504.19 717.55 0)
+		(at 407.67 354.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28456,7 +28468,7 @@
 		)
 	)
 	(label "IN_OS_Trapezoideum"
-		(at 477.52 774.7 180)
+		(at 381 411.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28466,7 +28478,7 @@
 		(uuid "7e246698-1fe5-437c-bcd8-538a9d59ec9f")
 	)
 	(label "IN_OS_Hamatum"
-		(at 504.19 735.33 0)
+		(at 407.67 372.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28486,7 +28498,7 @@
 		(uuid "82933c0c-e1fd-4027-a0a3-4f80f0e2d342")
 	)
 	(label "OUT_OS_Hamatum"
-		(at 504.19 750.57 0)
+		(at 407.67 387.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28526,7 +28538,7 @@
 		(uuid "8ef562f9-911b-4935-9599-0d332195d3a9")
 	)
 	(label "IN_OS_Hamatum"
-		(at 477.52 784.86 180)
+		(at 381 421.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28622,7 +28634,7 @@
 		(uuid "a89e65c9-3af3-4bf3-b1b9-f7851cbb3c74")
 	)
 	(label "IN_OS_Capitatum"
-		(at 477.52 779.78 180)
+		(at 381 416.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28642,7 +28654,7 @@
 		(uuid "b7a7cbc1-ee6d-493b-8165-235f0451cfa4")
 	)
 	(label "IN_OS_Trapezoideum"
-		(at 504.19 669.29 0)
+		(at 407.67 306.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28673,7 +28685,7 @@
 		)
 	)
 	(label "OS_Hamatum"
-		(at 425.45 735.33 180)
+		(at 328.93 372.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28767,7 +28779,7 @@
 		(uuid "d686e7ab-b8ae-462d-9860-c37c008d66ea")
 	)
 	(label "OUT_OS_Trapenzium"
-		(at 477.52 772.16 180)
+		(at 381 408.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28829,7 +28841,7 @@
 		(uuid "e88c01ce-40ca-4fce-bd7e-7f87992c8d36")
 	)
 	(label "OUT_OS_Trapezoideum"
-		(at 477.52 777.24 180)
+		(at 381 414.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36340,7 +36352,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,300Ω")
-		(at 447.04 637.54 90)
+		(at 350.52 274.32 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36351,7 +36363,7 @@
 		(fields_autoplaced yes)
 		(uuid "0c67d832-1d04-46f5-903b-1a54678074ce")
 		(property "Reference" "R110"
-			(at 447.04 633.73 90)
+			(at 350.52 270.51 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36361,7 +36373,7 @@
 			)
 		)
 		(property "Value" "300r"
-			(at 447.04 637.54 90)
+			(at 350.52 274.32 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -36371,7 +36383,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 447.04 639.318 90)
+			(at 350.52 276.098 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36382,7 +36394,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3000T5E_C23025.pdf"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36393,7 +36405,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 300Ω 0603 Chip Resistor - Surface Mount ROHS"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36404,7 +36416,7 @@
 			)
 		)
 		(property "LCSC" "C23025"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36415,7 +36427,7 @@
 			)
 		)
 		(property "Stock" "372967"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36426,7 +36438,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36437,7 +36449,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36448,7 +36460,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36459,7 +36471,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36470,7 +36482,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36481,7 +36493,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36492,7 +36504,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36503,7 +36515,7 @@
 			)
 		)
 		(property "Part" "0603WAF3000T5E"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36514,7 +36526,7 @@
 			)
 		)
 		(property "Resistance" "300Ω"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36525,7 +36537,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36536,7 +36548,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36547,7 +36559,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36558,7 +36570,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36569,7 +36581,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36580,7 +36592,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 447.04 637.54 0)
+			(at 350.52 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36591,7 +36603,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 447.04 637.54 90)
+			(at 350.52 274.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36602,7 +36614,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 447.04 637.54 90)
+			(at 350.52 274.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36613,7 +36625,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 447.04 637.54 90)
+			(at 350.52 274.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36624,7 +36636,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 447.04 637.54 90)
+			(at 350.52 274.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36635,7 +36647,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 447.04 637.54 90)
+			(at 350.52 274.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36646,7 +36658,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 447.04 637.54 90)
+			(at 350.52 274.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36673,7 +36685,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 459.74 687.07 0)
+		(at 363.22 323.85 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -36685,7 +36697,7 @@
 		(fields_autoplaced yes)
 		(uuid "0c6b7912-2e95-4d6d-8347-17b0045c4587")
 		(property "Reference" "#PWR0116"
-			(at 459.74 693.42 0)
+			(at 363.22 330.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36696,7 +36708,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 459.74 690.88 0)
+			(at 363.22 327.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36706,7 +36718,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 459.74 687.07 0)
+			(at 363.22 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36717,7 +36729,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 459.74 687.07 0)
+			(at 363.22 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36728,7 +36740,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 459.74 687.07 0)
+			(at 363.22 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37640,7 +37652,7 @@
 	)
 	(symbol
 		(lib_id "EasyEDA:GAQY212GS")
-		(at 477.52 742.95 0)
+		(at 381 379.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37650,7 +37662,7 @@
 		(dnp no)
 		(uuid "10d17f95-08cd-4e74-bf8f-986453040789")
 		(property "Reference" "U104"
-			(at 477.52 758.19 0)
+			(at 381 394.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37660,7 +37672,7 @@
 			)
 		)
 		(property "Value" "GAQY212GS"
-			(at 477.52 755.65 0)
+			(at 381 392.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37670,7 +37682,7 @@
 			)
 		)
 		(property "Footprint" "EasyEDA:SOP-4_L4.3-W4.4-P2.54-LS6.8-TR"
-			(at 477.52 758.19 0)
+			(at 381 394.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37681,7 +37693,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C7435107.pdf"
-			(at 477.52 760.73 0)
+			(at 381 397.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37692,7 +37704,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 477.52 742.95 0)
+			(at 381 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37703,7 +37715,7 @@
 			)
 		)
 		(property "Manufacturer" "SUPSiC(国晶微半导体)"
-			(at 477.52 763.27 0)
+			(at 381 400.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37714,7 +37726,7 @@
 			)
 		)
 		(property "MPN" "GAQY212GS"
-			(at 477.52 765.81 0)
+			(at 381 402.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37725,7 +37737,7 @@
 			)
 		)
 		(property "LCSC Part" "C7435107"
-			(at 477.52 768.35 0)
+			(at 381 405.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37736,7 +37748,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 477.52 742.95 0)
+			(at 381 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37747,7 +37759,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 477.52 742.95 0)
+			(at 381 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37758,7 +37770,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 477.52 742.95 0)
+			(at 381 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37769,7 +37781,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 477.52 742.95 0)
+			(at 381 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37780,7 +37792,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 477.52 742.95 0)
+			(at 381 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37791,7 +37803,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 477.52 742.95 0)
+			(at 381 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40178,7 +40190,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Diodes:TVS-Bi,SMBJ33CA")
-		(at 491.49 709.93 0)
+		(at 394.97 346.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40189,7 +40201,7 @@
 		(fields_autoplaced yes)
 		(uuid "15282c76-1026-4122-9b54-48c149747441")
 		(property "Reference" "D128"
-			(at 495.3 708.6599 0)
+			(at 398.78 345.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40200,7 +40212,7 @@
 			)
 		)
 		(property "Value" "SMBJ33CA"
-			(at 495.3 711.2 0)
+			(at 398.78 347.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40211,7 +40223,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:D_SMB"
-			(at 489.712 709.93 90)
+			(at 393.192 346.71 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40222,7 +40234,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2403240415_hongjiacheng-SMBJ33CA_C19077587.pdf"
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40233,7 +40245,7 @@
 			)
 		)
 		(property "Description" "11.26A 600W 53.3V 36.7V Bidirectional 33V SMB ESD and Surge Protection (TVS/ESD) ROHS"
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40244,7 +40256,7 @@
 			)
 		)
 		(property "LCSC" "C19077587"
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40255,7 +40267,7 @@
 			)
 		)
 		(property "Stock" "84885"
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40266,7 +40278,7 @@
 			)
 		)
 		(property "Price" "0.047USD"
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40277,7 +40289,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40288,7 +40300,7 @@
 			)
 		)
 		(property "Minimum Qty" "5"
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40299,7 +40311,7 @@
 			)
 		)
 		(property "Attrition Qty" "2"
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40310,7 +40322,7 @@
 			)
 		)
 		(property "Class" "Preferred Component"
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40321,7 +40333,7 @@
 			)
 		)
 		(property "Category" "Circuit Protection,Electrostatic And Surge Protection (TVS/ESD)"
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40332,7 +40344,7 @@
 			)
 		)
 		(property "Manufacturer" "hongjiacheng"
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40343,7 +40355,7 @@
 			)
 		)
 		(property "Part" "SMBJ33CA"
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40354,7 +40366,7 @@
 			)
 		)
 		(property "Mounting" ""
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40365,7 +40377,7 @@
 			)
 		)
 		(property "Assembly" ""
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40376,7 +40388,7 @@
 			)
 		)
 		(property "LCSC Part #" ""
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40387,7 +40399,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40398,7 +40410,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40409,7 +40421,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40420,7 +40432,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40431,7 +40443,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40442,7 +40454,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 491.49 709.93 0)
+			(at 394.97 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42045,7 +42057,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Diodes:TVS-Bi,SMBJ33CA")
-		(at 491.49 676.91 0)
+		(at 394.97 313.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42056,7 +42068,7 @@
 		(fields_autoplaced yes)
 		(uuid "1d7521b4-e4c2-4723-8e2c-64f785888292")
 		(property "Reference" "D104"
-			(at 495.3 675.6399 0)
+			(at 398.78 312.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42067,7 +42079,7 @@
 			)
 		)
 		(property "Value" "SMBJ33CA"
-			(at 495.3 678.18 0)
+			(at 398.78 314.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42078,7 +42090,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:D_SMB"
-			(at 489.712 676.91 90)
+			(at 393.192 313.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42089,7 +42101,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2403240415_hongjiacheng-SMBJ33CA_C19077587.pdf"
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42100,7 +42112,7 @@
 			)
 		)
 		(property "Description" "11.26A 600W 53.3V 36.7V Bidirectional 33V SMB ESD and Surge Protection (TVS/ESD) ROHS"
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42111,7 +42123,7 @@
 			)
 		)
 		(property "LCSC" "C19077587"
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42122,7 +42134,7 @@
 			)
 		)
 		(property "Stock" "84885"
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42133,7 +42145,7 @@
 			)
 		)
 		(property "Price" "0.047USD"
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42144,7 +42156,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42155,7 +42167,7 @@
 			)
 		)
 		(property "Minimum Qty" "5"
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42166,7 +42178,7 @@
 			)
 		)
 		(property "Attrition Qty" "2"
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42177,7 +42189,7 @@
 			)
 		)
 		(property "Class" "Preferred Component"
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42188,7 +42200,7 @@
 			)
 		)
 		(property "Category" "Circuit Protection,Electrostatic And Surge Protection (TVS/ESD)"
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42199,7 +42211,7 @@
 			)
 		)
 		(property "Manufacturer" "hongjiacheng"
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42210,7 +42222,7 @@
 			)
 		)
 		(property "Part" "SMBJ33CA"
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42221,7 +42233,7 @@
 			)
 		)
 		(property "Mounting" ""
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42232,7 +42244,7 @@
 			)
 		)
 		(property "Assembly" ""
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42243,7 +42255,7 @@
 			)
 		)
 		(property "LCSC Part #" ""
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42254,7 +42266,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42265,7 +42277,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42276,7 +42288,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42287,7 +42299,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42298,7 +42310,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42309,7 +42321,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 491.49 676.91 0)
+			(at 394.97 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42704,7 +42716,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 459.74 655.32 0)
+		(at 363.22 292.1 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -42716,7 +42728,7 @@
 		(fields_autoplaced yes)
 		(uuid "1f8f7958-8811-43be-a3b2-72f05efe5c20")
 		(property "Reference" "#PWR0117"
-			(at 459.74 661.67 0)
+			(at 363.22 298.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42727,7 +42739,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 459.74 659.13 0)
+			(at 363.22 295.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42737,7 +42749,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 459.74 655.32 0)
+			(at 363.22 292.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42748,7 +42760,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 459.74 655.32 0)
+			(at 363.22 292.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42759,7 +42771,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 459.74 655.32 0)
+			(at 363.22 292.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42787,8 +42799,8 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(in_bom no)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp yes)
 		(fields_autoplaced yes)
@@ -50140,7 +50152,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Green")
-		(at 459.74 713.74 0)
+		(at 363.22 350.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -50150,7 +50162,7 @@
 		(dnp no)
 		(uuid "3708e7af-a162-4ad5-a8f1-2545901dd1e8")
 		(property "Reference" "D127"
-			(at 454.66 712.3746 0)
+			(at 358.14 349.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50161,7 +50173,7 @@
 			)
 		)
 		(property "Value" "Green"
-			(at 454.66 714.9147 0)
+			(at 358.14 351.6947 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50172,7 +50184,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:D_0805"
-			(at 457.962 713.74 90)
+			(at 361.442 350.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50183,7 +50195,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151820_Hubei-KENTO-Elec-KT-0805G_C2297.pdf"
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50194,7 +50206,7 @@
 			)
 		)
 		(property "Description" "Emerald 0805 LED Indication - Discrete ROHS"
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50205,7 +50217,7 @@
 			)
 		)
 		(property "LCSC" "C2297"
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50216,7 +50228,7 @@
 			)
 		)
 		(property "Stock" "2062782"
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50227,7 +50239,7 @@
 			)
 		)
 		(property "Price" "0.014USD"
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50238,7 +50250,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50249,7 +50261,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50260,7 +50272,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50271,7 +50283,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50282,7 +50294,7 @@
 			)
 		)
 		(property "Category" "Optoelectronics,Light Emitting Diodes (LED)"
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50293,7 +50305,7 @@
 			)
 		)
 		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50304,7 +50316,7 @@
 			)
 		)
 		(property "Part" "KT-0805G"
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50315,7 +50327,7 @@
 			)
 		)
 		(property "Emitted Color" "Emerald"
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50326,7 +50338,7 @@
 			)
 		)
 		(property "Display" ""
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50337,7 +50349,7 @@
 			)
 		)
 		(property "JLCPCB ID" ""
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50348,7 +50360,7 @@
 			)
 		)
 		(property "Part Number" ""
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50359,7 +50371,7 @@
 			)
 		)
 		(property "Production Stage" ""
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50370,7 +50382,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50381,7 +50393,7 @@
 			)
 		)
 		(property "Specifications" ""
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50392,7 +50404,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50403,7 +50415,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50414,7 +50426,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50425,7 +50437,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50436,7 +50448,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50447,7 +50459,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 459.74 713.74 0)
+			(at 363.22 350.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54007,7 +54019,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
-		(at 445.77 717.55 270)
+		(at 349.25 354.33 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -54018,7 +54030,7 @@
 		(fields_autoplaced yes)
 		(uuid "49b2969f-ecf0-4859-9214-d7454f051b1a")
 		(property "Reference" "R116"
-			(at 445.77 713.74 90)
+			(at 349.25 350.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -54028,7 +54040,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 445.77 717.55 90)
+			(at 349.25 354.33 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -54038,7 +54050,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 445.77 715.772 90)
+			(at 349.25 352.552 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54049,7 +54061,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54060,7 +54072,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54071,7 +54083,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54082,7 +54094,7 @@
 			)
 		)
 		(property "Stock" "51181774"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54093,7 +54105,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54104,7 +54116,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54115,7 +54127,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54126,7 +54138,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54137,7 +54149,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54148,7 +54160,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54159,7 +54171,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54170,7 +54182,7 @@
 			)
 		)
 		(property "Part" "0603WAF1002T5E"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54181,7 +54193,7 @@
 			)
 		)
 		(property "Resistance" "10kΩ"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54192,7 +54204,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54203,7 +54215,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54214,7 +54226,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54225,7 +54237,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54236,7 +54248,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54247,7 +54259,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 445.77 717.55 0)
+			(at 349.25 354.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54258,7 +54270,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 445.77 717.55 90)
+			(at 349.25 354.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54269,7 +54281,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 445.77 717.55 90)
+			(at 349.25 354.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54280,7 +54292,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 445.77 717.55 90)
+			(at 349.25 354.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54291,7 +54303,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 445.77 717.55 90)
+			(at 349.25 354.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54302,7 +54314,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 445.77 717.55 90)
+			(at 349.25 354.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54313,7 +54325,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 445.77 717.55 90)
+			(at 349.25 354.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54739,7 +54751,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Diodes:TVS-Bi,SMBJ33CA")
-		(at 491.49 742.95 0)
+		(at 394.97 379.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -54750,7 +54762,7 @@
 		(fields_autoplaced yes)
 		(uuid "4c637c45-3b77-4846-be24-b52fe4f36949")
 		(property "Reference" "D130"
-			(at 495.3 741.6799 0)
+			(at 398.78 378.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -54761,7 +54773,7 @@
 			)
 		)
 		(property "Value" "SMBJ33CA"
-			(at 495.3 744.22 0)
+			(at 398.78 381 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -54772,7 +54784,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:D_SMB"
-			(at 489.712 742.95 90)
+			(at 393.192 379.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54783,7 +54795,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2403240415_hongjiacheng-SMBJ33CA_C19077587.pdf"
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54794,7 +54806,7 @@
 			)
 		)
 		(property "Description" "11.26A 600W 53.3V 36.7V Bidirectional 33V SMB ESD and Surge Protection (TVS/ESD) ROHS"
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54805,7 +54817,7 @@
 			)
 		)
 		(property "LCSC" "C19077587"
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54816,7 +54828,7 @@
 			)
 		)
 		(property "Stock" "84885"
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54827,7 +54839,7 @@
 			)
 		)
 		(property "Price" "0.047USD"
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54838,7 +54850,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54849,7 +54861,7 @@
 			)
 		)
 		(property "Minimum Qty" "5"
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54860,7 +54872,7 @@
 			)
 		)
 		(property "Attrition Qty" "2"
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54871,7 +54883,7 @@
 			)
 		)
 		(property "Class" "Preferred Component"
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54882,7 +54894,7 @@
 			)
 		)
 		(property "Category" "Circuit Protection,Electrostatic And Surge Protection (TVS/ESD)"
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54893,7 +54905,7 @@
 			)
 		)
 		(property "Manufacturer" "hongjiacheng"
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54904,7 +54916,7 @@
 			)
 		)
 		(property "Part" "SMBJ33CA"
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54915,7 +54927,7 @@
 			)
 		)
 		(property "Mounting" ""
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54926,7 +54938,7 @@
 			)
 		)
 		(property "Assembly" ""
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54937,7 +54949,7 @@
 			)
 		)
 		(property "LCSC Part #" ""
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54948,7 +54960,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54959,7 +54971,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54970,7 +54982,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54981,7 +54993,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54992,7 +55004,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55003,7 +55015,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 491.49 742.95 0)
+			(at 394.97 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57138,7 +57150,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Green")
-		(at 459.74 680.72 0)
+		(at 363.22 317.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -57148,7 +57160,7 @@
 		(dnp no)
 		(uuid "51c3a0c8-56e2-4a13-b6cf-bc7070be66bb")
 		(property "Reference" "D103"
-			(at 454.66 679.3546 0)
+			(at 358.14 316.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -57159,7 +57171,7 @@
 			)
 		)
 		(property "Value" "Green"
-			(at 454.66 681.8947 0)
+			(at 358.14 318.6747 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -57170,7 +57182,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:D_0805"
-			(at 457.962 680.72 90)
+			(at 361.442 317.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57181,7 +57193,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151820_Hubei-KENTO-Elec-KT-0805G_C2297.pdf"
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57192,7 +57204,7 @@
 			)
 		)
 		(property "Description" "Emerald 0805 LED Indication - Discrete ROHS"
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57203,7 +57215,7 @@
 			)
 		)
 		(property "LCSC" "C2297"
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57214,7 +57226,7 @@
 			)
 		)
 		(property "Stock" "2062782"
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57225,7 +57237,7 @@
 			)
 		)
 		(property "Price" "0.014USD"
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57236,7 +57248,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57247,7 +57259,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57258,7 +57270,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57269,7 +57281,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57280,7 +57292,7 @@
 			)
 		)
 		(property "Category" "Optoelectronics,Light Emitting Diodes (LED)"
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57291,7 +57303,7 @@
 			)
 		)
 		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57302,7 +57314,7 @@
 			)
 		)
 		(property "Part" "KT-0805G"
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57313,7 +57325,7 @@
 			)
 		)
 		(property "Emitted Color" "Emerald"
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57324,7 +57336,7 @@
 			)
 		)
 		(property "Display" ""
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57335,7 +57347,7 @@
 			)
 		)
 		(property "JLCPCB ID" ""
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57346,7 +57358,7 @@
 			)
 		)
 		(property "Part Number" ""
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57357,7 +57369,7 @@
 			)
 		)
 		(property "Production Stage" ""
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57368,7 +57380,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57379,7 +57391,7 @@
 			)
 		)
 		(property "Specifications" ""
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57390,7 +57402,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57401,7 +57413,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57412,7 +57424,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57423,7 +57435,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57434,7 +57446,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57445,7 +57457,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 459.74 680.72 0)
+			(at 363.22 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60766,7 +60778,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 440.69 739.14 90)
+		(at 344.17 375.92 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -60777,7 +60789,7 @@
 		(dnp no)
 		(uuid "57f2623a-4631-4198-bd01-705c9d4cd8c8")
 		(property "Reference" "TP124"
-			(at 432.816 738.632 90)
+			(at 336.296 375.412 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -60787,7 +60799,7 @@
 			)
 		)
 		(property "Value" "~"
-			(at 437.388 741.68 90)
+			(at 340.868 378.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -60797,7 +60809,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
-			(at 440.69 744.22 0)
+			(at 344.17 381 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60808,7 +60820,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 440.69 744.22 0)
+			(at 344.17 381 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60819,7 +60831,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 440.69 739.14 0)
+			(at 344.17 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60830,7 +60842,7 @@
 			)
 		)
 		(property "Mounting" "THT"
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60841,7 +60853,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60852,7 +60864,7 @@
 			)
 		)
 		(property "CREATOR" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60863,7 +60875,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60874,7 +60886,7 @@
 			)
 		)
 		(property "MANUFACTURER" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60885,7 +60897,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60896,7 +60908,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60907,7 +60919,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60918,7 +60930,7 @@
 			)
 		)
 		(property "PARTREV" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60929,7 +60941,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60940,7 +60952,7 @@
 			)
 		)
 		(property "STANDARD" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60951,7 +60963,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60962,7 +60974,7 @@
 			)
 		)
 		(property "VERIFIER" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60973,7 +60985,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60984,7 +60996,7 @@
 			)
 		)
 		(property "Display" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60995,7 +61007,7 @@
 			)
 		)
 		(property "JLCPCB ID" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61006,7 +61018,7 @@
 			)
 		)
 		(property "Part Number" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61017,7 +61029,7 @@
 			)
 		)
 		(property "Production Stage" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61028,7 +61040,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61039,7 +61051,7 @@
 			)
 		)
 		(property "Specifications" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61050,7 +61062,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61061,7 +61073,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61072,7 +61084,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61083,7 +61095,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61094,7 +61106,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61105,7 +61117,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 440.69 739.14 90)
+			(at 344.17 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64060,7 +64072,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,300Ω")
-		(at 447.04 702.31 90)
+		(at 350.52 339.09 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -64071,7 +64083,7 @@
 		(fields_autoplaced yes)
 		(uuid "5dbaf6fe-ae61-469f-989c-eba363776247")
 		(property "Reference" "R117"
-			(at 447.04 698.5 90)
+			(at 350.52 335.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -64081,7 +64093,7 @@
 			)
 		)
 		(property "Value" "300r"
-			(at 447.04 702.31 90)
+			(at 350.52 339.09 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -64091,7 +64103,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 447.04 704.088 90)
+			(at 350.52 340.868 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64102,7 +64114,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3000T5E_C23025.pdf"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64113,7 +64125,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 300Ω 0603 Chip Resistor - Surface Mount ROHS"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64124,7 +64136,7 @@
 			)
 		)
 		(property "LCSC" "C23025"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64135,7 +64147,7 @@
 			)
 		)
 		(property "Stock" "372967"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64146,7 +64158,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64157,7 +64169,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64168,7 +64180,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64179,7 +64191,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64190,7 +64202,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64201,7 +64213,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64212,7 +64224,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64223,7 +64235,7 @@
 			)
 		)
 		(property "Part" "0603WAF3000T5E"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64234,7 +64246,7 @@
 			)
 		)
 		(property "Resistance" "300Ω"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64245,7 +64257,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64256,7 +64268,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64267,7 +64279,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64278,7 +64290,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64289,7 +64301,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64300,7 +64312,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 447.04 702.31 0)
+			(at 350.52 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64311,7 +64323,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 447.04 702.31 90)
+			(at 350.52 339.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64322,7 +64334,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 447.04 702.31 90)
+			(at 350.52 339.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64333,7 +64345,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 447.04 702.31 90)
+			(at 350.52 339.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64344,7 +64356,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 447.04 702.31 90)
+			(at 350.52 339.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64355,7 +64367,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 447.04 702.31 90)
+			(at 350.52 339.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64366,7 +64378,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 447.04 702.31 90)
+			(at 350.52 339.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64393,7 +64405,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Green")
-		(at 459.74 648.97 0)
+		(at 363.22 285.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -64403,7 +64415,7 @@
 		(dnp no)
 		(uuid "5e5efbf8-af26-4aa0-add8-4a31b79d1375")
 		(property "Reference" "D101"
-			(at 454.66 647.6046 0)
+			(at 358.14 284.3846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -64414,7 +64426,7 @@
 			)
 		)
 		(property "Value" "Green"
-			(at 454.66 650.1447 0)
+			(at 358.14 286.9247 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -64425,7 +64437,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:D_0805"
-			(at 457.962 648.97 90)
+			(at 361.442 285.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64436,7 +64448,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151820_Hubei-KENTO-Elec-KT-0805G_C2297.pdf"
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64447,7 +64459,7 @@
 			)
 		)
 		(property "Description" "Emerald 0805 LED Indication - Discrete ROHS"
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64458,7 +64470,7 @@
 			)
 		)
 		(property "LCSC" "C2297"
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64469,7 +64481,7 @@
 			)
 		)
 		(property "Stock" "2062782"
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64480,7 +64492,7 @@
 			)
 		)
 		(property "Price" "0.014USD"
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64491,7 +64503,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64502,7 +64514,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64513,7 +64525,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64524,7 +64536,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64535,7 +64547,7 @@
 			)
 		)
 		(property "Category" "Optoelectronics,Light Emitting Diodes (LED)"
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64546,7 +64558,7 @@
 			)
 		)
 		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64557,7 +64569,7 @@
 			)
 		)
 		(property "Part" "KT-0805G"
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64568,7 +64580,7 @@
 			)
 		)
 		(property "Emitted Color" "Emerald"
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64579,7 +64591,7 @@
 			)
 		)
 		(property "Display" ""
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64590,7 +64602,7 @@
 			)
 		)
 		(property "JLCPCB ID" ""
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64601,7 +64613,7 @@
 			)
 		)
 		(property "Part Number" ""
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64612,7 +64624,7 @@
 			)
 		)
 		(property "Production Stage" ""
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64623,7 +64635,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64634,7 +64646,7 @@
 			)
 		)
 		(property "Specifications" ""
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64645,7 +64657,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64656,7 +64668,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64667,7 +64679,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64678,7 +64690,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64689,7 +64701,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64700,7 +64712,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 459.74 648.97 0)
+			(at 363.22 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68632,7 +68644,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 440.69 673.1 90)
+		(at 344.17 309.88 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -68643,7 +68655,7 @@
 		(dnp no)
 		(uuid "679dce07-eb2f-48f4-b25a-9123dadc17c7")
 		(property "Reference" "TP122"
-			(at 432.816 672.592 90)
+			(at 336.296 309.372 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -68653,7 +68665,7 @@
 			)
 		)
 		(property "Value" "~"
-			(at 437.388 675.64 90)
+			(at 340.868 312.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -68663,7 +68675,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
-			(at 440.69 678.18 0)
+			(at 344.17 314.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68674,7 +68686,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 440.69 678.18 0)
+			(at 344.17 314.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68685,7 +68697,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 440.69 673.1 0)
+			(at 344.17 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68696,7 +68708,7 @@
 			)
 		)
 		(property "Mounting" "THT"
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68707,7 +68719,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68718,7 +68730,7 @@
 			)
 		)
 		(property "CREATOR" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68729,7 +68741,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68740,7 +68752,7 @@
 			)
 		)
 		(property "MANUFACTURER" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68751,7 +68763,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68762,7 +68774,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68773,7 +68785,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68784,7 +68796,7 @@
 			)
 		)
 		(property "PARTREV" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68795,7 +68807,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68806,7 +68818,7 @@
 			)
 		)
 		(property "STANDARD" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68817,7 +68829,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68828,7 +68840,7 @@
 			)
 		)
 		(property "VERIFIER" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68839,7 +68851,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68850,7 +68862,7 @@
 			)
 		)
 		(property "Display" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68861,7 +68873,7 @@
 			)
 		)
 		(property "JLCPCB ID" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68872,7 +68884,7 @@
 			)
 		)
 		(property "Part Number" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68883,7 +68895,7 @@
 			)
 		)
 		(property "Production Stage" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68894,7 +68906,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68905,7 +68917,7 @@
 			)
 		)
 		(property "Specifications" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68916,7 +68928,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68927,7 +68939,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68938,7 +68950,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68949,7 +68961,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68960,7 +68972,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68971,7 +68983,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 440.69 673.1 90)
+			(at 344.17 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73896,7 +73908,7 @@
 	)
 	(symbol
 		(lib_id "C0805C104K5RACTU:1990067")
-		(at 481.33 778.51 0)
+		(at 384.81 415.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -73907,7 +73919,7 @@
 		(fields_autoplaced yes)
 		(uuid "719b48ad-2ff1-4525-93df-6eebc4b65959")
 		(property "Reference" "CN102"
-			(at 486.41 777.2399 0)
+			(at 389.89 414.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -73918,7 +73930,7 @@
 			)
 		)
 		(property "Value" "1990067"
-			(at 486.41 779.7799 0)
+			(at 389.89 416.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -73929,7 +73941,7 @@
 			)
 		)
 		(property "Footprint" "C0805C104K5RACTU:CONN-TH_8P-P2.50_1990067"
-			(at 481.33 795.02 0)
+			(at 384.81 431.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73940,7 +73952,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C17327671.pdf"
-			(at 481.33 797.56 0)
+			(at 384.81 434.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73951,7 +73963,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73962,7 +73974,7 @@
 			)
 		)
 		(property "Manufacturer" "Phoenix Contact(菲尼克斯)"
-			(at 481.33 800.1 0)
+			(at 384.81 436.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73973,7 +73985,7 @@
 			)
 		)
 		(property "MPN" "1990067"
-			(at 481.33 802.64 0)
+			(at 384.81 439.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73984,7 +73996,7 @@
 			)
 		)
 		(property "LCSC Part #" "C17327671"
-			(at 481.33 805.18 0)
+			(at 384.81 441.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73995,7 +74007,7 @@
 			)
 		)
 		(property "Field10" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74006,7 +74018,7 @@
 			)
 		)
 		(property "Field9" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74017,7 +74029,7 @@
 			)
 		)
 		(property "Notes" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74028,7 +74040,7 @@
 			)
 		)
 		(property "Part Type" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74039,7 +74051,7 @@
 			)
 		)
 		(property "Priority" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74050,7 +74062,7 @@
 			)
 		)
 		(property "Rating" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74061,7 +74073,7 @@
 			)
 		)
 		(property "SKU" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74072,7 +74084,7 @@
 			)
 		)
 		(property "Status" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74083,7 +74095,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74094,7 +74106,7 @@
 			)
 		)
 		(property "Supplier PN" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74105,7 +74117,7 @@
 			)
 		)
 		(property "Temperature" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74116,7 +74128,7 @@
 			)
 		)
 		(property "Tolerance" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74127,7 +74139,7 @@
 			)
 		)
 		(property "Voltage" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74138,7 +74150,7 @@
 			)
 		)
 		(property "Mounting" "THT"
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74149,7 +74161,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74160,7 +74172,7 @@
 			)
 		)
 		(property "CREATOR" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74171,7 +74183,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74182,7 +74194,7 @@
 			)
 		)
 		(property "MANUFACTURER" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74193,7 +74205,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74204,7 +74216,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74215,7 +74227,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74226,7 +74238,7 @@
 			)
 		)
 		(property "PARTREV" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74237,7 +74249,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74248,7 +74260,7 @@
 			)
 		)
 		(property "STANDARD" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74259,7 +74271,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74270,7 +74282,7 @@
 			)
 		)
 		(property "VERIFIER" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74281,7 +74293,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74292,7 +74304,7 @@
 			)
 		)
 		(property "Assembly" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74303,7 +74315,7 @@
 			)
 		)
 		(property "Display" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74314,7 +74326,7 @@
 			)
 		)
 		(property "JLCPCB ID" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74325,7 +74337,7 @@
 			)
 		)
 		(property "Part Number" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74336,7 +74348,7 @@
 			)
 		)
 		(property "Production Stage" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74347,7 +74359,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74358,7 +74370,7 @@
 			)
 		)
 		(property "Specifications" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74369,7 +74381,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74380,7 +74392,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74391,7 +74403,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74402,7 +74414,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74413,7 +74425,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74424,7 +74436,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 481.33 778.51 0)
+			(at 384.81 415.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74548,7 +74560,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
-		(at 445.77 684.53 270)
+		(at 349.25 321.31 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -74559,7 +74571,7 @@
 		(fields_autoplaced yes)
 		(uuid "77f84498-afdc-409c-a06f-36b1094e63d1")
 		(property "Reference" "R113"
-			(at 445.77 680.72 90)
+			(at 349.25 317.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -74569,7 +74581,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 445.77 684.53 90)
+			(at 349.25 321.31 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -74579,7 +74591,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 445.77 682.752 90)
+			(at 349.25 319.532 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74590,7 +74602,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74601,7 +74613,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74612,7 +74624,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74623,7 +74635,7 @@
 			)
 		)
 		(property "Stock" "51181774"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74634,7 +74646,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74645,7 +74657,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74656,7 +74668,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74667,7 +74679,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74678,7 +74690,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74689,7 +74701,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74700,7 +74712,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74711,7 +74723,7 @@
 			)
 		)
 		(property "Part" "0603WAF1002T5E"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74722,7 +74734,7 @@
 			)
 		)
 		(property "Resistance" "10kΩ"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74733,7 +74745,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74744,7 +74756,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74755,7 +74767,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74766,7 +74778,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74777,7 +74789,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74788,7 +74800,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 445.77 684.53 0)
+			(at 349.25 321.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74799,7 +74811,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 445.77 684.53 90)
+			(at 349.25 321.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74810,7 +74822,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 445.77 684.53 90)
+			(at 349.25 321.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74821,7 +74833,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 445.77 684.53 90)
+			(at 349.25 321.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74832,7 +74844,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 445.77 684.53 90)
+			(at 349.25 321.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74843,7 +74855,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 445.77 684.53 90)
+			(at 349.25 321.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74854,7 +74866,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 445.77 684.53 90)
+			(at 349.25 321.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74881,7 +74893,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,1kΩ")
-		(at 459.74 706.12 0)
+		(at 363.22 342.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -74891,7 +74903,7 @@
 		(dnp no)
 		(uuid "7c0ddf83-0944-4cbb-a155-0586972e30a8")
 		(property "Reference" "R151"
-			(at 452.628 705.866 0)
+			(at 356.108 342.646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -74902,7 +74914,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 459.74 706.12 90)
+			(at 363.22 342.9 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -74912,7 +74924,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 457.962 706.12 90)
+			(at 361.442 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74923,7 +74935,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74934,7 +74946,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 1kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74945,7 +74957,7 @@
 			)
 		)
 		(property "LCSC" "C21190"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74956,7 +74968,7 @@
 			)
 		)
 		(property "Stock" "27538425"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74967,7 +74979,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74978,7 +74990,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74989,7 +75001,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75000,7 +75012,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75011,7 +75023,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75022,7 +75034,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75033,7 +75045,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75044,7 +75056,7 @@
 			)
 		)
 		(property "Part" "0603WAF1001T5E"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75055,7 +75067,7 @@
 			)
 		)
 		(property "Resistance" "1kΩ"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75066,7 +75078,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75077,7 +75089,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75088,7 +75100,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75099,7 +75111,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75110,7 +75122,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75121,7 +75133,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75132,7 +75144,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75143,7 +75155,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75154,7 +75166,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75165,7 +75177,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75176,7 +75188,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75187,7 +75199,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 459.74 706.12 0)
+			(at 363.22 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75906,7 +75918,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 440.69 641.35 90)
+		(at 344.17 278.13 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -75917,7 +75929,7 @@
 		(dnp no)
 		(uuid "7f289bcd-ad79-45dd-9f1d-8e822a52b729")
 		(property "Reference" "TP113"
-			(at 432.816 640.842 90)
+			(at 336.296 277.622 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -75927,7 +75939,7 @@
 			)
 		)
 		(property "Value" "~"
-			(at 437.388 643.89 90)
+			(at 340.868 280.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -75937,7 +75949,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
-			(at 440.69 646.43 0)
+			(at 344.17 283.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75948,7 +75960,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 440.69 646.43 0)
+			(at 344.17 283.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75959,7 +75971,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 440.69 641.35 0)
+			(at 344.17 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75970,7 +75982,7 @@
 			)
 		)
 		(property "Mounting" "THT"
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75981,7 +75993,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75992,7 +76004,7 @@
 			)
 		)
 		(property "CREATOR" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76003,7 +76015,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76014,7 +76026,7 @@
 			)
 		)
 		(property "MANUFACTURER" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76025,7 +76037,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76036,7 +76048,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76047,7 +76059,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76058,7 +76070,7 @@
 			)
 		)
 		(property "PARTREV" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76069,7 +76081,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76080,7 +76092,7 @@
 			)
 		)
 		(property "STANDARD" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76091,7 +76103,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76102,7 +76114,7 @@
 			)
 		)
 		(property "VERIFIER" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76113,7 +76125,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76124,7 +76136,7 @@
 			)
 		)
 		(property "Display" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76135,7 +76147,7 @@
 			)
 		)
 		(property "JLCPCB ID" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76146,7 +76158,7 @@
 			)
 		)
 		(property "Part Number" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76157,7 +76169,7 @@
 			)
 		)
 		(property "Production Stage" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76168,7 +76180,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76179,7 +76191,7 @@
 			)
 		)
 		(property "Specifications" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76190,7 +76202,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76201,7 +76213,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76212,7 +76224,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76223,7 +76235,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76234,7 +76246,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76245,7 +76257,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 440.69 641.35 90)
+			(at 344.17 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77889,7 +77901,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,1kΩ")
-		(at 459.74 673.1 0)
+		(at 363.22 309.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -77899,7 +77911,7 @@
 		(dnp no)
 		(uuid "8625ef12-3d4b-46aa-a667-04cc2f441f83")
 		(property "Reference" "R115"
-			(at 452.628 672.846 0)
+			(at 356.108 309.626 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -77910,7 +77922,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 459.74 673.1 90)
+			(at 363.22 309.88 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -77920,7 +77932,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 457.962 673.1 90)
+			(at 361.442 309.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77931,7 +77943,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77942,7 +77954,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 1kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77953,7 +77965,7 @@
 			)
 		)
 		(property "LCSC" "C21190"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77964,7 +77976,7 @@
 			)
 		)
 		(property "Stock" "27538425"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77975,7 +77987,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77986,7 +77998,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77997,7 +78009,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78008,7 +78020,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78019,7 +78031,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78030,7 +78042,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78041,7 +78053,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78052,7 +78064,7 @@
 			)
 		)
 		(property "Part" "0603WAF1001T5E"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78063,7 +78075,7 @@
 			)
 		)
 		(property "Resistance" "1kΩ"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78074,7 +78086,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78085,7 +78097,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78096,7 +78108,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78107,7 +78119,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78118,7 +78130,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78129,7 +78141,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78140,7 +78152,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78151,7 +78163,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78162,7 +78174,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78173,7 +78185,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78184,7 +78196,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78195,7 +78207,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 459.74 673.1 0)
+			(at 363.22 309.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80281,7 +80293,7 @@
 	)
 	(symbol
 		(lib_id "EasyEDA:GAQY212GS")
-		(at 477.52 645.16 0)
+		(at 381 281.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -80291,7 +80303,7 @@
 		(dnp no)
 		(uuid "8f4a53d7-6ba6-4a9d-af04-3b956fc5fffc")
 		(property "Reference" "U111"
-			(at 477.52 660.4 0)
+			(at 381 297.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -80301,7 +80313,7 @@
 			)
 		)
 		(property "Value" "GAQY212GS"
-			(at 477.52 657.86 0)
+			(at 381 294.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -80311,7 +80323,7 @@
 			)
 		)
 		(property "Footprint" "EasyEDA:SOP-4_L4.3-W4.4-P2.54-LS6.8-TR"
-			(at 477.52 660.4 0)
+			(at 381 297.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80322,7 +80334,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C7435107.pdf"
-			(at 477.52 662.94 0)
+			(at 381 299.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80333,7 +80345,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 477.52 645.16 0)
+			(at 381 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80344,7 +80356,7 @@
 			)
 		)
 		(property "Manufacturer" "SUPSiC(国晶微半导体)"
-			(at 477.52 665.48 0)
+			(at 381 302.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80355,7 +80367,7 @@
 			)
 		)
 		(property "MPN" "GAQY212GS"
-			(at 477.52 668.02 0)
+			(at 381 304.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80366,7 +80378,7 @@
 			)
 		)
 		(property "LCSC Part" "C7435107"
-			(at 477.52 670.56 0)
+			(at 381 307.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80377,7 +80389,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 477.52 645.16 0)
+			(at 381 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80388,7 +80400,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 477.52 645.16 0)
+			(at 381 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80399,7 +80411,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 477.52 645.16 0)
+			(at 381 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80410,7 +80422,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 477.52 645.16 0)
+			(at 381 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80421,7 +80433,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 477.52 645.16 0)
+			(at 381 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80432,7 +80444,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 477.52 645.16 0)
+			(at 381 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80942,7 +80954,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
-		(at 445.77 652.78 270)
+		(at 349.25 289.56 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -80953,7 +80965,7 @@
 		(fields_autoplaced yes)
 		(uuid "91951367-ff91-4b6a-afbe-6acc8210409e")
 		(property "Reference" "R112"
-			(at 445.77 648.97 90)
+			(at 349.25 285.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -80963,7 +80975,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 445.77 652.78 90)
+			(at 349.25 289.56 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -80973,7 +80985,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 445.77 651.002 90)
+			(at 349.25 287.782 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80984,7 +80996,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80995,7 +81007,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81006,7 +81018,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81017,7 +81029,7 @@
 			)
 		)
 		(property "Stock" "51181774"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81028,7 +81040,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81039,7 +81051,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81050,7 +81062,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81061,7 +81073,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81072,7 +81084,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81083,7 +81095,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81094,7 +81106,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81105,7 +81117,7 @@
 			)
 		)
 		(property "Part" "0603WAF1002T5E"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81116,7 +81128,7 @@
 			)
 		)
 		(property "Resistance" "10kΩ"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81127,7 +81139,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81138,7 +81150,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81149,7 +81161,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81160,7 +81172,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81171,7 +81183,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81182,7 +81194,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 445.77 652.78 0)
+			(at 349.25 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81193,7 +81205,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 445.77 652.78 90)
+			(at 349.25 289.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81204,7 +81216,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 445.77 652.78 90)
+			(at 349.25 289.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81215,7 +81227,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 445.77 652.78 90)
+			(at 349.25 289.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81226,7 +81238,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 445.77 652.78 90)
+			(at 349.25 289.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81237,7 +81249,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 445.77 652.78 90)
+			(at 349.25 289.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81248,7 +81260,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 445.77 652.78 90)
+			(at 349.25 289.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81275,7 +81287,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 459.74 753.11 0)
+		(at 363.22 389.89 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -81287,7 +81299,7 @@
 		(fields_autoplaced yes)
 		(uuid "91e45120-d8fb-499a-8c92-3b50d4843d57")
 		(property "Reference" "#PWR0119"
-			(at 459.74 759.46 0)
+			(at 363.22 396.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81298,7 +81310,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 459.74 756.92 0)
+			(at 363.22 393.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -81308,7 +81320,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 459.74 753.11 0)
+			(at 363.22 389.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81319,7 +81331,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 459.74 753.11 0)
+			(at 363.22 389.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81330,7 +81342,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 459.74 753.11 0)
+			(at 363.22 389.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82865,7 +82877,7 @@
 	)
 	(symbol
 		(lib_id "EasyEDA:GAQY212GS")
-		(at 477.52 676.91 0)
+		(at 381 313.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -82875,7 +82887,7 @@
 		(dnp no)
 		(uuid "97f99644-b162-44f5-ba01-2f34489af1b4")
 		(property "Reference" "U101"
-			(at 477.52 692.15 0)
+			(at 381 328.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -82885,7 +82897,7 @@
 			)
 		)
 		(property "Value" "GAQY212GS"
-			(at 477.52 689.61 0)
+			(at 381 326.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -82895,7 +82907,7 @@
 			)
 		)
 		(property "Footprint" "EasyEDA:SOP-4_L4.3-W4.4-P2.54-LS6.8-TR"
-			(at 477.52 692.15 0)
+			(at 381 328.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82906,7 +82918,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C7435107.pdf"
-			(at 477.52 694.69 0)
+			(at 381 331.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82917,7 +82929,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 477.52 676.91 0)
+			(at 381 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82928,7 +82940,7 @@
 			)
 		)
 		(property "Manufacturer" "SUPSiC(国晶微半导体)"
-			(at 477.52 697.23 0)
+			(at 381 334.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82939,7 +82951,7 @@
 			)
 		)
 		(property "MPN" "GAQY212GS"
-			(at 477.52 699.77 0)
+			(at 381 336.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82950,7 +82962,7 @@
 			)
 		)
 		(property "LCSC Part" "C7435107"
-			(at 477.52 702.31 0)
+			(at 381 339.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82961,7 +82973,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 477.52 676.91 0)
+			(at 381 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82972,7 +82984,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 477.52 676.91 0)
+			(at 381 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82983,7 +82995,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 477.52 676.91 0)
+			(at 381 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82994,7 +83006,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 477.52 676.91 0)
+			(at 381 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -83005,7 +83017,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 477.52 676.91 0)
+			(at 381 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -83016,7 +83028,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 477.52 676.91 0)
+			(at 381 313.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86076,7 +86088,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 440.69 706.12 90)
+		(at 344.17 342.9 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -86087,7 +86099,7 @@
 		(dnp no)
 		(uuid "a3dc4554-75a5-4422-ac73-08c13e0b8c0c")
 		(property "Reference" "TP123"
-			(at 432.816 705.612 90)
+			(at 336.296 342.392 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -86097,7 +86109,7 @@
 			)
 		)
 		(property "Value" "~"
-			(at 437.388 708.66 90)
+			(at 340.868 345.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -86107,7 +86119,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
-			(at 440.69 711.2 0)
+			(at 344.17 347.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86118,7 +86130,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 440.69 711.2 0)
+			(at 344.17 347.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86129,7 +86141,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 440.69 706.12 0)
+			(at 344.17 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86140,7 +86152,7 @@
 			)
 		)
 		(property "Mounting" "THT"
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86151,7 +86163,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86162,7 +86174,7 @@
 			)
 		)
 		(property "CREATOR" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86173,7 +86185,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86184,7 +86196,7 @@
 			)
 		)
 		(property "MANUFACTURER" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86195,7 +86207,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86206,7 +86218,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86217,7 +86229,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86228,7 +86240,7 @@
 			)
 		)
 		(property "PARTREV" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86239,7 +86251,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86250,7 +86262,7 @@
 			)
 		)
 		(property "STANDARD" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86261,7 +86273,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86272,7 +86284,7 @@
 			)
 		)
 		(property "VERIFIER" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86283,7 +86295,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86294,7 +86306,7 @@
 			)
 		)
 		(property "Display" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86305,7 +86317,7 @@
 			)
 		)
 		(property "JLCPCB ID" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86316,7 +86328,7 @@
 			)
 		)
 		(property "Part Number" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86327,7 +86339,7 @@
 			)
 		)
 		(property "Production Stage" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86338,7 +86350,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86349,7 +86361,7 @@
 			)
 		)
 		(property "Specifications" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86360,7 +86372,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86371,7 +86383,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86382,7 +86394,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86393,7 +86405,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86404,7 +86416,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86415,7 +86427,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 440.69 706.12 90)
+			(at 344.17 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91034,7 +91046,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,1kΩ")
-		(at 459.74 641.35 0)
+		(at 363.22 278.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -91044,7 +91056,7 @@
 		(dnp no)
 		(uuid "b0e36733-0ac7-4aa6-a75e-6abc4c92e79b")
 		(property "Reference" "R111"
-			(at 452.628 641.096 0)
+			(at 356.108 277.876 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -91055,7 +91067,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 459.74 641.35 90)
+			(at 363.22 278.13 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -91065,7 +91077,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 457.962 641.35 90)
+			(at 361.442 278.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91076,7 +91088,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91087,7 +91099,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 1kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91098,7 +91110,7 @@
 			)
 		)
 		(property "LCSC" "C21190"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91109,7 +91121,7 @@
 			)
 		)
 		(property "Stock" "27538425"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91120,7 +91132,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91131,7 +91143,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91142,7 +91154,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91153,7 +91165,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91164,7 +91176,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91175,7 +91187,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91186,7 +91198,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91197,7 +91209,7 @@
 			)
 		)
 		(property "Part" "0603WAF1001T5E"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91208,7 +91220,7 @@
 			)
 		)
 		(property "Resistance" "1kΩ"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91219,7 +91231,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91230,7 +91242,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91241,7 +91253,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91252,7 +91264,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91263,7 +91275,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91274,7 +91286,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91285,7 +91297,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91296,7 +91308,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91307,7 +91319,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91318,7 +91330,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91329,7 +91341,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91340,7 +91352,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 459.74 641.35 0)
+			(at 363.22 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93712,7 +93724,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
-		(at 445.77 750.57 270)
+		(at 349.25 387.35 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -93723,7 +93735,7 @@
 		(fields_autoplaced yes)
 		(uuid "b816b795-501c-4225-a66f-0d6c27420788")
 		(property "Reference" "R152"
-			(at 445.77 746.76 90)
+			(at 349.25 383.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -93733,7 +93745,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 445.77 750.57 90)
+			(at 349.25 387.35 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -93743,7 +93755,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 445.77 748.792 90)
+			(at 349.25 385.572 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93754,7 +93766,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93765,7 +93777,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93776,7 +93788,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93787,7 +93799,7 @@
 			)
 		)
 		(property "Stock" "51181774"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93798,7 +93810,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93809,7 +93821,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93820,7 +93832,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93831,7 +93843,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93842,7 +93854,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93853,7 +93865,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93864,7 +93876,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93875,7 +93887,7 @@
 			)
 		)
 		(property "Part" "0603WAF1002T5E"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93886,7 +93898,7 @@
 			)
 		)
 		(property "Resistance" "10kΩ"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93897,7 +93909,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93908,7 +93920,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93919,7 +93931,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93930,7 +93942,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93941,7 +93953,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93952,7 +93964,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 445.77 750.57 0)
+			(at 349.25 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93963,7 +93975,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 445.77 750.57 90)
+			(at 349.25 387.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93974,7 +93986,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 445.77 750.57 90)
+			(at 349.25 387.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93985,7 +93997,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 445.77 750.57 90)
+			(at 349.25 387.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93996,7 +94008,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 445.77 750.57 90)
+			(at 349.25 387.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94007,7 +94019,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 445.77 750.57 90)
+			(at 349.25 387.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94018,7 +94030,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 445.77 750.57 90)
+			(at 349.25 387.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102269,7 +102281,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,300Ω")
-		(at 447.04 735.33 90)
+		(at 350.52 372.11 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -102280,7 +102292,7 @@
 		(fields_autoplaced yes)
 		(uuid "d8a398d8-f2bd-4518-98b5-43f2726700d7")
 		(property "Reference" "R153"
-			(at 447.04 731.52 90)
+			(at 350.52 368.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -102290,7 +102302,7 @@
 			)
 		)
 		(property "Value" "300r"
-			(at 447.04 735.33 90)
+			(at 350.52 372.11 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -102300,7 +102312,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 447.04 737.108 90)
+			(at 350.52 373.888 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102311,7 +102323,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3000T5E_C23025.pdf"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102322,7 +102334,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 300Ω 0603 Chip Resistor - Surface Mount ROHS"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102333,7 +102345,7 @@
 			)
 		)
 		(property "LCSC" "C23025"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102344,7 +102356,7 @@
 			)
 		)
 		(property "Stock" "372967"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102355,7 +102367,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102366,7 +102378,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102377,7 +102389,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102388,7 +102400,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102399,7 +102411,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102410,7 +102422,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102421,7 +102433,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102432,7 +102444,7 @@
 			)
 		)
 		(property "Part" "0603WAF3000T5E"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102443,7 +102455,7 @@
 			)
 		)
 		(property "Resistance" "300Ω"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102454,7 +102466,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102465,7 +102477,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102476,7 +102488,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102487,7 +102499,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102498,7 +102510,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102509,7 +102521,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 447.04 735.33 0)
+			(at 350.52 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102520,7 +102532,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 447.04 735.33 90)
+			(at 350.52 372.11 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102531,7 +102543,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 447.04 735.33 90)
+			(at 350.52 372.11 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102542,7 +102554,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 447.04 735.33 90)
+			(at 350.52 372.11 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102553,7 +102565,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 447.04 735.33 90)
+			(at 350.52 372.11 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102564,7 +102576,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 447.04 735.33 90)
+			(at 350.52 372.11 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102575,7 +102587,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 447.04 735.33 90)
+			(at 350.52 372.11 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103146,7 +103158,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,1kΩ")
-		(at 459.74 739.14 0)
+		(at 363.22 375.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -103156,7 +103168,7 @@
 		(dnp no)
 		(uuid "da3f6f30-466e-4871-b7f3-22eb25a3ef5c")
 		(property "Reference" "R154"
-			(at 452.628 738.886 0)
+			(at 356.108 375.666 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -103167,7 +103179,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 459.74 739.14 90)
+			(at 363.22 375.92 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -103177,7 +103189,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 457.962 739.14 90)
+			(at 361.442 375.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103188,7 +103200,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103199,7 +103211,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 1kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103210,7 +103222,7 @@
 			)
 		)
 		(property "LCSC" "C21190"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103221,7 +103233,7 @@
 			)
 		)
 		(property "Stock" "27538425"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103232,7 +103244,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103243,7 +103255,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103254,7 +103266,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103265,7 +103277,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103276,7 +103288,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103287,7 +103299,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103298,7 +103310,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103309,7 +103321,7 @@
 			)
 		)
 		(property "Part" "0603WAF1001T5E"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103320,7 +103332,7 @@
 			)
 		)
 		(property "Resistance" "1kΩ"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103331,7 +103343,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103342,7 +103354,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103353,7 +103365,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103364,7 +103376,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103375,7 +103387,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103386,7 +103398,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103397,7 +103409,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103408,7 +103420,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103419,7 +103431,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103430,7 +103442,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103441,7 +103453,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103452,7 +103464,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 459.74 739.14 0)
+			(at 363.22 375.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105489,7 +105501,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0603,300Ω")
-		(at 447.04 669.29 90)
+		(at 350.52 306.07 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -105500,7 +105512,7 @@
 		(fields_autoplaced yes)
 		(uuid "deb241d0-a57e-408a-874c-5ac2bc470b8e")
 		(property "Reference" "R114"
-			(at 447.04 665.48 90)
+			(at 350.52 302.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -105510,7 +105522,7 @@
 			)
 		)
 		(property "Value" "300r"
-			(at 447.04 669.29 90)
+			(at 350.52 306.07 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -105520,7 +105532,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 447.04 671.068 90)
+			(at 350.52 307.848 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105531,7 +105543,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3000T5E_C23025.pdf"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105542,7 +105554,7 @@
 			)
 		)
 		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 300Ω 0603 Chip Resistor - Surface Mount ROHS"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105553,7 +105565,7 @@
 			)
 		)
 		(property "LCSC" "C23025"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105564,7 +105576,7 @@
 			)
 		)
 		(property "Stock" "372967"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105575,7 +105587,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105586,7 +105598,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105597,7 +105609,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105608,7 +105620,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105619,7 +105631,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105630,7 +105642,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105641,7 +105653,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105652,7 +105664,7 @@
 			)
 		)
 		(property "Part" "0603WAF3000T5E"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105663,7 +105675,7 @@
 			)
 		)
 		(property "Resistance" "300Ω"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105674,7 +105686,7 @@
 			)
 		)
 		(property "Power(Watts)" "100mW"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105685,7 +105697,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105696,7 +105708,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "75V"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105707,7 +105719,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105718,7 +105730,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105729,7 +105741,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 447.04 669.29 0)
+			(at 350.52 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105740,7 +105752,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 447.04 669.29 90)
+			(at 350.52 306.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105751,7 +105763,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 447.04 669.29 90)
+			(at 350.52 306.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105762,7 +105774,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 447.04 669.29 90)
+			(at 350.52 306.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105773,7 +105785,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 447.04 669.29 90)
+			(at 350.52 306.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105784,7 +105796,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 447.04 669.29 90)
+			(at 350.52 306.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105795,7 +105807,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 447.04 669.29 90)
+			(at 350.52 306.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106547,7 +106559,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 459.74 720.09 0)
+		(at 363.22 356.87 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -106559,7 +106571,7 @@
 		(fields_autoplaced yes)
 		(uuid "e2ab86f4-d364-4e0b-aab7-3506d5135d2b")
 		(property "Reference" "#PWR0118"
-			(at 459.74 726.44 0)
+			(at 363.22 363.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106570,7 +106582,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 459.74 723.9 0)
+			(at 363.22 360.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -106580,7 +106592,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 459.74 720.09 0)
+			(at 363.22 356.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106591,7 +106603,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 459.74 720.09 0)
+			(at 363.22 356.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106602,7 +106614,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 459.74 720.09 0)
+			(at 363.22 356.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107723,7 +107735,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Green")
-		(at 459.74 746.76 0)
+		(at 363.22 383.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -107733,7 +107745,7 @@
 		(dnp no)
 		(uuid "e678e63c-bec7-42aa-81a8-7e133b299394")
 		(property "Reference" "D129"
-			(at 454.66 745.3946 0)
+			(at 358.14 382.1746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -107744,7 +107756,7 @@
 			)
 		)
 		(property "Value" "Green"
-			(at 454.66 747.9347 0)
+			(at 358.14 384.7147 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -107755,7 +107767,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:D_0805"
-			(at 457.962 746.76 90)
+			(at 361.442 383.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107766,7 +107778,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151820_Hubei-KENTO-Elec-KT-0805G_C2297.pdf"
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107777,7 +107789,7 @@
 			)
 		)
 		(property "Description" "Emerald 0805 LED Indication - Discrete ROHS"
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107788,7 +107800,7 @@
 			)
 		)
 		(property "LCSC" "C2297"
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107799,7 +107811,7 @@
 			)
 		)
 		(property "Stock" "2062782"
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107810,7 +107822,7 @@
 			)
 		)
 		(property "Price" "0.014USD"
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107821,7 +107833,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107832,7 +107844,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107843,7 +107855,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107854,7 +107866,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107865,7 +107877,7 @@
 			)
 		)
 		(property "Category" "Optoelectronics,Light Emitting Diodes (LED)"
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107876,7 +107888,7 @@
 			)
 		)
 		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107887,7 +107899,7 @@
 			)
 		)
 		(property "Part" "KT-0805G"
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107898,7 +107910,7 @@
 			)
 		)
 		(property "Emitted Color" "Emerald"
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107909,7 +107921,7 @@
 			)
 		)
 		(property "Display" ""
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107920,7 +107932,7 @@
 			)
 		)
 		(property "JLCPCB ID" ""
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107931,7 +107943,7 @@
 			)
 		)
 		(property "Part Number" ""
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107942,7 +107954,7 @@
 			)
 		)
 		(property "Production Stage" ""
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107953,7 +107965,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107964,7 +107976,7 @@
 			)
 		)
 		(property "Specifications" ""
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107975,7 +107987,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107986,7 +107998,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107997,7 +108009,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108008,7 +108020,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108019,7 +108031,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108030,7 +108042,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 459.74 746.76 0)
+			(at 363.22 383.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108057,7 +108069,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Diodes:TVS-Bi,SMBJ33CA")
-		(at 491.49 645.16 0)
+		(at 394.97 281.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -108068,7 +108080,7 @@
 		(fields_autoplaced yes)
 		(uuid "e78cb77b-017a-45da-9859-afa4a90ef852")
 		(property "Reference" "D102"
-			(at 495.3 643.8899 0)
+			(at 398.78 280.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -108079,7 +108091,7 @@
 			)
 		)
 		(property "Value" "SMBJ33CA"
-			(at 495.3 646.43 0)
+			(at 398.78 283.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -108090,7 +108102,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:D_SMB"
-			(at 489.712 645.16 90)
+			(at 393.192 281.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108101,7 +108113,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2403240415_hongjiacheng-SMBJ33CA_C19077587.pdf"
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108112,7 +108124,7 @@
 			)
 		)
 		(property "Description" "11.26A 600W 53.3V 36.7V Bidirectional 33V SMB ESD and Surge Protection (TVS/ESD) ROHS"
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108123,7 +108135,7 @@
 			)
 		)
 		(property "LCSC" "C19077587"
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108134,7 +108146,7 @@
 			)
 		)
 		(property "Stock" "84885"
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108145,7 +108157,7 @@
 			)
 		)
 		(property "Price" "0.047USD"
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108156,7 +108168,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108167,7 +108179,7 @@
 			)
 		)
 		(property "Minimum Qty" "5"
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108178,7 +108190,7 @@
 			)
 		)
 		(property "Attrition Qty" "2"
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108189,7 +108201,7 @@
 			)
 		)
 		(property "Class" "Preferred Component"
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108200,7 +108212,7 @@
 			)
 		)
 		(property "Category" "Circuit Protection,Electrostatic And Surge Protection (TVS/ESD)"
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108211,7 +108223,7 @@
 			)
 		)
 		(property "Manufacturer" "hongjiacheng"
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108222,7 +108234,7 @@
 			)
 		)
 		(property "Part" "SMBJ33CA"
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108233,7 +108245,7 @@
 			)
 		)
 		(property "Mounting" ""
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108244,7 +108256,7 @@
 			)
 		)
 		(property "Assembly" ""
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108255,7 +108267,7 @@
 			)
 		)
 		(property "LCSC Part #" ""
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108266,7 +108278,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108277,7 +108289,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108288,7 +108300,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108299,7 +108311,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108310,7 +108322,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108321,7 +108333,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 491.49 645.16 0)
+			(at 394.97 281.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108348,7 +108360,7 @@
 	)
 	(symbol
 		(lib_id "EasyEDA:GAQY212GS")
-		(at 477.52 709.93 0)
+		(at 381 346.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -108358,7 +108370,7 @@
 		(dnp no)
 		(uuid "e7fd5777-6541-4eca-aa71-bfb079913a85")
 		(property "Reference" "U102"
-			(at 477.52 725.17 0)
+			(at 381 361.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -108368,7 +108380,7 @@
 			)
 		)
 		(property "Value" "GAQY212GS"
-			(at 477.52 722.63 0)
+			(at 381 359.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -108378,7 +108390,7 @@
 			)
 		)
 		(property "Footprint" "EasyEDA:SOP-4_L4.3-W4.4-P2.54-LS6.8-TR"
-			(at 477.52 725.17 0)
+			(at 381 361.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108389,7 +108401,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C7435107.pdf"
-			(at 477.52 727.71 0)
+			(at 381 364.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108400,7 +108412,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 477.52 709.93 0)
+			(at 381 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108411,7 +108423,7 @@
 			)
 		)
 		(property "Manufacturer" "SUPSiC(国晶微半导体)"
-			(at 477.52 730.25 0)
+			(at 381 367.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108422,7 +108434,7 @@
 			)
 		)
 		(property "MPN" "GAQY212GS"
-			(at 477.52 732.79 0)
+			(at 381 369.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108433,7 +108445,7 @@
 			)
 		)
 		(property "LCSC Part" "C7435107"
-			(at 477.52 735.33 0)
+			(at 381 372.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108444,7 +108456,7 @@
 			)
 		)
 		(property "Clamping Voltage" ""
-			(at 477.52 709.93 0)
+			(at 381 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108455,7 +108467,7 @@
 			)
 		)
 		(property "Number of Channels" ""
-			(at 477.52 709.93 0)
+			(at 381 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108466,7 +108478,7 @@
 			)
 		)
 		(property "Peak Pulse Current (Ipp)" ""
-			(at 477.52 709.93 0)
+			(at 381 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108477,7 +108489,7 @@
 			)
 		)
 		(property "Peak Pulse Power Dissipation (Ppp)" ""
-			(at 477.52 709.93 0)
+			(at 381 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108488,7 +108500,7 @@
 			)
 		)
 		(property "Voltage - Breakdown" ""
-			(at 477.52 709.93 0)
+			(at 381 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108499,7 +108511,7 @@
 			)
 		)
 		(property "level of protection" ""
-			(at 477.52 709.93 0)
+			(at 381 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
