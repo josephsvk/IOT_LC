@@ -1343,6 +1343,186 @@
           "label": "Output Current (Max)",
           "name": "Output Current (Max)",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Contact Discharge Vesd",
+          "name": "Contact Discharge Vesd",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Reverse Transfer Capacitance (Crss@Vds)",
+          "name": "Reverse Transfer Capacitance (Crss@Vds)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Clamping Voltage@Ipp",
+          "name": "Clamping Voltage@Ipp",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Peak Pulse Power Dissipation (Ppp)",
+          "name": "Peak Pulse Power Dissipation (Ppp)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Continuous Drain Current (Id)",
+          "name": "Continuous Drain Current (Id)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Reverse Stand-Off Voltage (Vrwm)",
+          "name": "Reverse Stand-Off Voltage (Vrwm)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Number Of Lines",
+          "name": "Number Of Lines",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Reverse Leakage Current",
+          "name": "Reverse Leakage Current",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Total Gate Charge (Qg@Vgs)",
+          "name": "Total Gate Charge (Qg@Vgs)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Rectified Current",
+          "name": "Rectified Current",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Clamping Voltage",
+          "name": "Clamping Voltage",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Power Dissipation",
+          "name": "Power Dissipation",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Voltage - Breakdown",
+          "name": "Voltage - Breakdown",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Power Dissipation (Pd)",
+          "name": "Power Dissipation (Pd)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Zener Impedance (Zzt)",
+          "name": "Zener Impedance (Zzt)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Zener Voltage (Nom)",
+          "name": "Zener Voltage (Nom)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Zener Voltage (Range)",
+          "name": "Zener Voltage (Range)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Drain Source On Resistance (RDS(on)@Vgs,Id)",
+          "name": "Drain Source On Resistance (RDS(on)@Vgs,Id)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "level of protection",
+          "name": "level of protection",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Input Capacitance (Ciss@Vds)",
+          "name": "Input Capacitance (Ciss@Vds)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Emitted Color",
+          "name": "Emitted Color",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Peak Pulse Current (Ipp)",
+          "name": "Peak Pulse Current (Ipp)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Number of Channels",
+          "name": "Number of Channels",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Junction Capacitance(Cj)@1Mhz",
+          "name": "Junction Capacitance(Cj)@1Mhz",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Gate Threshold Voltage (Vgs(th)@Id)",
+          "name": "Gate Threshold Voltage (Vgs(th)@Id)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Drain Source Voltage (Vdss)",
+          "name": "Drain Source Voltage (Vdss)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Peak Pulse Power(Ppp)@8/20Us",
+          "name": "Peak Pulse Power(Ppp)@8/20Us",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Peak Pulse Current(Ipp)@8/20Us",
+          "name": "Peak Pulse Current(Ipp)@8/20Us",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Breakdown Voltage (Vbr)",
+          "name": "Breakdown Voltage (Vbr)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Polarity",
+          "name": "Polarity",
+          "show": false
         }
       ],
       "filter_string": "",
