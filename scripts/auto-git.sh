@@ -14,19 +14,22 @@ if [[ "$(git branch --show-current)" != "$GIT_BRANCH" ]]; then
     echo "Skipping: checked-out branch differs from $GIT_BRANCH"
     exit 0
 fi
-for cmd in git sha256sum python3 pdfinfo; do
+for cmd in git sha256sum python3 pdfinfo flock; do
     command -v "$cmd" >/dev/null || { echo "Missing: $cmd" >&2; exit 1; }
 done
 # Use only existing files; tracked deletions should not break hashing.
 # Each path and content is included in the digest. Outputs/docs are excluded.
 calculate_source_hash() {
-  git ls-files --cached --others --exclude-standard -z -- \
-    '*.kicad_sch' '*.kicad_pcb' '*.kicad_pro' '*.kicad_dru' \
-    '*.kicad_sym' '*.kicad_mod' '*.kicad_wks' \
-    '.kicad-automation.conf' 'scripts/export-pdf.sh' \
-    'scripts/generate-readme.py' 'scripts/check-docs.py' \
-    'scripts/render-pcb-3d.py' 'scripts/generate-smd-outputs.py' \
-    | sort -zu | while IFS= read -r -d '' path; do
+  {
+    git ls-files --cached --others --exclude-standard -z -- \
+      '*.kicad_sch' '*.kicad_pcb' '*.kicad_pro' '*.kicad_dru' \
+      '*.kicad_sym' '*.kicad_mod' '*.kicad_wks' \
+      'scripts/export-pdf.sh' 'scripts/generate-readme.py' \
+      'scripts/check-docs.py' 'scripts/render-pcb-3d.py' \
+      'scripts/generate-smd-outputs.py'
+    # This local config is intentionally ignored by Git, but affects export inputs.
+    printf '%s\0' '.kicad-automation.conf'
+  } | sort -zu | while IFS= read -r -d '' path; do
         [[ -f "$path" ]] && sha256sum -- "$path" || true
       done | sha256sum | cut -d' ' -f1
 }
@@ -68,6 +71,13 @@ for path in "${add_paths[@]}"; do
 done
 if ((${#existing_paths[@]})); then
   git add -- "${existing_paths[@]}"
+fi
+# A design save can happen after export validation but while Git is staging.
+# Leave the staged work for the next cycle, which will re-export the new input.
+staged_source_hash="$(calculate_source_hash)"
+if [[ "$source_hash" != "$staged_source_hash" ]]; then
+    echo 'Design changed while staging; deferring commit to next cycle' >&2
+    exit 1
 fi
 git diff --cached --check -- "*.sh" "*.py" "*.md" ".gitignore" ".kicad-automation.conf"
 if ! git diff --cached --quiet; then
