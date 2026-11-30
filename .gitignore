@@ -27,7 +27,6 @@ venv/
 *.pos
 *.dxf
 *.kicad_pcb.zip
-/docs/pdf/
 /docs/models/
 /jlcpcb/
 /smd/

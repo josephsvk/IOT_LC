@@ -25,7 +25,7 @@ def pages(path):
 def render(pdf, page, prefix):
     target_prefix = IMAGES / f'{prefix}-{page:03d}'
     subprocess.run(['pdftoppm', '-f', str(page), '-l', str(page), '-singlefile',
-                    '-r', '180', '-png', str(pdf), str(target_prefix)], check=True)
+                    '-r', '300', '-png', str(pdf), str(target_prefix)], check=True)
     target = target_prefix.with_suffix('.png')
     with Image.open(target) as loaded:
         im = loaded.convert('RGB')
@@ -35,8 +35,6 @@ def render(pdf, page, prefix):
     if rect:
         im = im.crop(rect)
     im = ImageOps.expand(im, border=28, fill='white')
-    if im.width > 2400:
-        im = im.resize((2400, round(im.height * 2400 / im.width)), Image.Resampling.LANCZOS)
     im.save(target, optimize=True)
     return target.relative_to(ROOT).as_posix()
 

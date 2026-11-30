@@ -50,6 +50,7 @@ fi
 # exports) unstaged.
 git add -u
 git add -- \
+  docs/pdf/*.pdf \
   scripts/auto-git.sh \
   scripts/check-docs.py \
   scripts/export-pdf.sh \
