@@ -49,7 +49,7 @@ fi
 # reproduce this job. Leave unrelated new files (for example local fabrication
 # exports) unstaged.
 git add -u
-git add -- \
+add_paths=( \
   docs/pdf/*.pdf \
   scripts/auto-git.sh \
   scripts/check-docs.py \
@@ -61,6 +61,14 @@ git add -- \
   systemd/kicad-pcb-render.service \
   rychle-spustenie/README.md \
   rychle-spustenie/render.sh
+)
+existing_paths=()
+for path in "${add_paths[@]}"; do
+  [[ -e "$path" ]] && existing_paths+=("$path")
+done
+if ((${#existing_paths[@]})); then
+  git add -- "${existing_paths[@]}"
+fi
 git diff --cached --check -- "*.sh" "*.py" "*.md" ".gitignore" ".kicad-automation.conf"
 if ! git diff --cached --quiet; then
     git commit -m "Auto backup: $(date '+%Y-%m-%d %H:%M:%S')"
