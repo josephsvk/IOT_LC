@@ -82651,7 +82651,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0805,10kΩ")
-		(at 250.19 434.34 90)
+		(at 250.19 434.34 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -82682,7 +82682,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0805"
-			(at 250.19 436.118 90)
+			(at 250.19 432.562 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
